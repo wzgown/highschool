@@ -1,0 +1,341 @@
+{
+ "date": "2026-12-04",
+ "scrape_time": "2026-12-04T08:04:03",
+ "method": "curl",
+ "total_districts": 16,
+ "success_count": 11,
+ "failed_count": 5,
+ "partial_count": 0,
+ "districts": [
+  {
+   "name": "闵行",
+   "url": "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/xxgk_jyj_ywxx_8/List/list_0.htm",
+   "http_code": "200",
+   "bytes": 33221,
+   "prev_bytes": 33221,
+   "sha256": "3a40388067039f70fbee9b165a761a737940009592ef817e41f4972ff594c816",
+   "prev_sha256": "3a40388067039f70fbee9b165a761a737940009592ef817e41f4972ff594c816",
+   "retried": 0,
+   "items": [],
+   "kw_titles": [
+    "高中阶段学校招生",
+    "高中阶段学校招生|2026年上海市中等学校高中阶段招生（闵行区）",
+    "高中阶段学校招生|2026年上海市高中学校“1至15志愿”统一招生录取最低分数线（闵行区）",
+    "高中阶段学校招生|转发关于2026年上海市8所民办高中降低最低投档控制分数线的公告",
+    "高中阶段学校招生|转发2026年上海市高中阶段学校招生最低投档控制分数线确定",
+    "高中阶段学校招生|转发上海市教育考试院负责人就2026年上海市高中阶段学校招生录取工作答学生问",
+    "高中阶段学校招生|2026年上海市高中阶段学校名额分配综合评价”名额分配到校“招生计划（闵行区）",
+    "高中阶段学校招生|2026年上海市高中名额分配到区招生计划（闵行区）",
+    "高中阶段学校招生|2026年闵行区高中阶段学校招收区级优秀体育学生、艺术骨干学生资格确认汇总表",
+    "高中阶段学校招生|2026年闵行区高中学校“校园开放日”信息汇总",
+    "高中阶段学校招生|2026年闵行区中招跨区生报名及后续工作注意事项"
+   ],
+   "status": "identical",
+   "note": "byte+sha(strip) identical to 2026-12-03; carry"
+  },
+  {
+   "name": "浦东",
+   "url": "https://www.pudong.gov.cn/jyj/",
+   "http_code": "412",
+   "bytes": 0,
+   "prev_bytes": 3090,
+   "sha256": "",
+   "prev_sha256": "5cc1bde4f5ba22dc52c35e8fcb5b44316a78e0520d7021b7cbfd600b5348f323",
+   "retried": 1,
+   "items": [],
+   "kw_titles": [],
+   "status": "failed",
+   "note": "rc412 failed 412/0B; chronic episode day31 (since 11-04)); no retry per policy"
+  },
+  {
+   "name": "徐汇",
+   "url": "https://www.xuhui.gov.cn/zsks/egov/front2018/cat/216",
+   "http_code": "200",
+   "bytes": 11869,
+   "prev_bytes": 11869,
+   "sha256": "2220c77155dfaf2ed8727cbc214e420c6ea1a179e5b6eee3dbd40b9bff2de80a",
+   "prev_sha256": "2220c77155dfaf2ed8727cbc214e420c6ea1a179e5b6eee3dbd40b9bff2de80a",
+   "retried": 0,
+   "items": [],
+   "kw_titles": [
+    "中考招生",
+    "2026年上海市高中学校“1至15志愿”统一招生录取最低分数线（徐汇区）",
+    "关于2026年徐汇区中招跨区（跨入徐汇）学生收取《2026徐汇区高中阶段学校招生计划 ...",
+    "徐汇区2026年高中名额分配到校招生计划",
+    "徐汇区2026年高中名额分配到区招生计划",
+    "2026年徐汇区中招跨区报名（跨入）学生注意事项",
+    "2026年徐汇区中考报名往届生返沪生现场确认须知",
+    "2025年上海市高中学校1至15志愿统一招生录取最低分数线（徐汇区）",
+    "关于2025年徐汇区中招跨区（跨入徐汇）学生收取《2025徐汇区高中阶段学校招生计划 ...",
+    "徐汇区2025年名额分配到校招生计划",
+    "徐汇区2025年上海市高中名额分配到区招生计划"
+   ],
+   "status": "identical",
+   "note": "byte+sha(strip) identical to 2026-12-03; carry"
+  },
+  {
+   "name": "黄浦",
+   "url": "https://zhaoban.hpe.cn",
+   "http_code": "200",
+   "bytes": 36492,
+   "prev_bytes": 36409,
+   "sha256": "fa10b037a684823c21b1c3066d7403b8cd61dc78ff2717e15441f4d541e83ce5",
+   "prev_sha256": "e67c193072b3eeb40b78ef3f5a0d28e8dcb8a8950017d97c08a53f2abdc6df92",
+   "retried": 0,
+   "items": [],
+   "kw_titles": [
+    "2026年黄浦区高中阶段招生录取去向查询：时间：7月23日10：00--8月13日16：00（征求志愿时间：7月23日10：00--7月24日12：00）",
+    "2026年黄浦区初中毕业升学体育考试..."
+   ],
+   "status": "drift",
+   "note": "BYTE-DRIFT 36409->36492B (+83B) stable x2; known 录取去向查询 banner date-window rotation (window now 7月23日10:00--8月13日16:00征求志愿 variant); 0 genuinely new items"
+  },
+  {
+   "name": "静安",
+   "url": "https://www.ja.edu.sh.cn/",
+   "http_code": "0",
+   "bytes": 0,
+   "prev_bytes": 0,
+   "sha256": "",
+   "prev_sha256": "",
+   "retried": 1,
+   "items": [],
+   "kw_titles": [],
+   "status": "failed",
+   "note": "rc? failed 0/0B; chronic episode day17 (since 11-17)); no retry per policy"
+  },
+  {
+   "name": "杨浦",
+   "url": "https://www.shyp.gov.cn/shypq/jyj/",
+   "http_code": "404",
+   "bytes": 0,
+   "prev_bytes": 1107,
+   "sha256": "",
+   "prev_sha256": "72fae2a094b72353dac63ac231084ce09814a11b0444941d21fa5b5c0b0881bb",
+   "retried": 1,
+   "items": [],
+   "kw_titles": [],
+   "status": "failed",
+   "note": "rc404 failed 404/0B; chronic episode day25 (since 11-09)); no retry per policy"
+  },
+  {
+   "name": "宝山",
+   "url": "https://www.bsedu.org.cn/baoshan/zkxx/index.jhtml",
+   "http_code": "200",
+   "bytes": 14854,
+   "prev_bytes": 14854,
+   "sha256": "cf69f12ab72f61cb7d1e4e97ea515968373666b125692d3a5123947c75133a50",
+   "prev_sha256": "cf69f12ab72f61cb7d1e4e97ea515968373666b125692d3a5123947c75133a50",
+   "retried": 0,
+   "items": [],
+   "kw_titles": [
+    "初中招生",
+    "高中招生",
+    "关于2026年宝山区中考无录取去向考生征求志愿的通知",
+    "2026年上海市中职校“1至15志愿”统一招生录取最低分数线（宝山区）",
+    "2026年上海市高中学校“1至15志愿”统一招生录取最低分数线（宝山区）",
+    "2026年中考跨入宝山区的外区考生领取招生计划递交档案的通知",
+    "2026年上海市初中学业水平考试考点安排表",
+    "2026年上海市高中名额分配到区、到校招生计划 （宝山区）",
+    "2026年中考跨入宝山区的外区考生的注意事项",
+    "关于2025年宝山区中考无录取去向考生征求志愿的通知",
+    "2025年上海市中职校“1至15志愿”统一招生录取最低分数线（宝山区）",
+    "2025年上海市高中学校“1至15志愿”统一招生录取最低分数线（宝山区）"
+   ],
+   "status": "identical",
+   "note": "byte+sha(strip) identical to 2026-12-03; carry"
+  },
+  {
+   "name": "嘉定",
+   "url": "https://www.jiading.gov.cn/jiaoyu/",
+   "http_code": "200",
+   "bytes": 54918,
+   "prev_bytes": 0,
+   "sha256": "bff24a615f90040b75f4278ee43aa4b22a21c5a38f72b9665085a29651b9ba44",
+   "prev_sha256": "",
+   "retried": false,
+   "items": [],
+   "kw_titles": [],
+   "status": "success",
+   "note": "recovered from 12-03 000 -> 200/54918B stable x2; byte-drift vs 12-02 55432->54918B (-514B, sha-diff); anchor-pair diff: all deltas non-中考 education-news rotation (幼儿园/教师招聘/人事任免/培训审批); 0 中考 keywords; no new data"
+  },
+  {
+   "name": "长宁",
+   "url": "https://kszx.chneic.sh.cn/IndexAction.action",
+   "http_code": "200",
+   "bytes": 29971,
+   "prev_bytes": 29971,
+   "sha256": "dfb21cf386b0ece7b171edf3da3ea920145cdcac20f659208a01d364897d945b",
+   "prev_sha256": "d199e64413b2e59f152a8a635cbd38260c654af7423f2762a1cc4759c8d961bf",
+   "retried": 0,
+   "items": [],
+   "kw_titles": [
+    "高中招生",
+    "2026年上海市高中学校“1至15志愿”统一招生录取分数线（长宁区）",
+    "2026年中考投档缺额情况表(长宁区）",
+    "2026年上海市高中学校“名额分配到校”招生录取最低分数线（长宁区）"
+   ],
+   "status": "drift",
+   "note": "token-churn family (jsessionid/date-widget): byte-equal 29971B, sha-diff; refetch stable x2; kw new=0; items carried"
+  },
+  {
+   "name": "普陀",
+   "url": "https://kszx.pte.sh.cn",
+   "http_code": "200",
+   "bytes": 159,
+   "prev_bytes": 159,
+   "sha256": "b1a93719170203a53a7375f014667f239cf63a30a63756aa67622074ab9036ad",
+   "prev_sha256": "b1a93719170203a53a7375f014667f239cf63a30a63756aa67622074ab9036ad",
+   "retried": 0,
+   "items": [],
+   "kw_titles": [],
+   "status": "identical",
+   "note": "byte+sha(strip) identical to 2026-12-03; carry"
+  },
+  {
+   "name": "虹口",
+   "url": "https://kszx.hongkouedu.com",
+   "http_code": "0",
+   "bytes": 0,
+   "prev_bytes": 0,
+   "sha256": "",
+   "prev_sha256": "",
+   "retried": 1,
+   "items": [],
+   "kw_titles": [],
+   "status": "failed",
+   "note": "rc? failed 0/0B; chronic episode day32 (since 11-02)); no retry per policy"
+  },
+  {
+   "name": "松江",
+   "url": "https://zsb.sjedu.cn",
+   "http_code": "200",
+   "bytes": 2097,
+   "prev_bytes": 2097,
+   "sha256": "1de7b613403b8fcb80784791c888943d7de7bdd81346d51a9a93fc1633c9b8fb",
+   "prev_sha256": "1de7b613403b8fcb80784791c888943d7de7bdd81346d51a9a93fc1633c9b8fb",
+   "retried": 0,
+   "items": [],
+   "kw_titles": [],
+   "status": "identical",
+   "note": "byte+sha(strip) identical to 2026-12-03; carry"
+  },
+  {
+   "name": "金山",
+   "url": "https://www.jsedu.sh.cn",
+   "http_code": "200",
+   "bytes": 20789,
+   "prev_bytes": 20789,
+   "sha256": "9c2f5f33bd721e9a77808e2d7223119c0a075ae3a755064e9ed3d4b100083078",
+   "prev_sha256": "9c2f5f33bd721e9a77808e2d7223119c0a075ae3a755064e9ed3d4b100083078",
+   "retried": 0,
+   "items": [],
+   "kw_titles": [],
+   "status": "identical",
+   "note": "byte+sha(strip) identical to 2026-12-03; carry"
+  },
+  {
+   "name": "奉贤",
+   "url": "http://www.swzx.shfxjy.cn/",
+   "http_code": "0",
+   "bytes": 0,
+   "prev_bytes": 0,
+   "sha256": "",
+   "prev_sha256": "",
+   "retried": 1,
+   "items": [],
+   "kw_titles": [],
+   "status": "failed",
+   "note": "rc? failed 0/0B; chronic episode day7 (since 11-28)); no retry per policy"
+  },
+  {
+   "name": "青浦",
+   "url": "https://kszx.qpedu.cn",
+   "http_code": "200",
+   "bytes": 15143,
+   "prev_bytes": 15143,
+   "sha256": "c60d039eda93806e44b73f7685e9533dead98cc5e8308784698e194fe52000ce",
+   "prev_sha256": "c60d039eda93806e44b73f7685e9533dead98cc5e8308784698e194fe52000ce",
+   "retried": 0,
+   "items": [
+    {
+     "title": "中考中招",
+     "url": ""
+    },
+    {
+     "title": "录取查询",
+     "url": ""
+    },
+    {
+     "title": "转：上海市教育委员会关于2026年上海市高中阶段学校招生工作的若干意见",
+     "url": ""
+    },
+    {
+     "title": "2026年青浦区中考“跨区（跨入）考生”考后相关事宜注意事项",
+     "url": ""
+    },
+    {
+     "title": "2026年青浦区往届生、返沪生中考报名现场确认须知",
+     "url": ""
+    },
+    {
+     "title": "转：关于《2026年上海中考中招指南（报名篇、考试篇、信息篇）》一书发行的通知",
+     "url": ""
+    },
+    {
+     "title": "中考成绩查询",
+     "url": ""
+    }
+   ],
+   "kw_titles": [
+    "中考中招",
+    "录取查询",
+    "转：上海市教育委员会关于2026年上海市高中阶段学校招生工作的若干意见",
+    "2026年青浦区中考“跨区（跨入）考生”考后相关事宜注意事项",
+    "2026年青浦区往届生、返沪生中考报名现场确认须知",
+    "转：关于《2026年上海中考中招指南（报名篇、考试篇、信息篇）》一书发行的通知",
+    "中考成绩查询"
+   ],
+   "status": "identical",
+   "note": "byte+sha(strip) identical to 2026-12-03; carry"
+  },
+  {
+   "name": "崇明",
+   "url": "https://www.shcm.gov.cn",
+   "http_code": "200",
+   "bytes": 68603,
+   "prev_bytes": 68649,
+   "sha256": "cf9085c87872e3aec566c22d790da6e63f0aea2ea5458eb81fdb19659617efa2",
+   "prev_sha256": "4b9d6578f0cb17d08d758a1281272ec70daeabf313fc06f44773c8c9325efb32",
+   "retried": 0,
+   "items": [],
+   "kw_titles": [
+    "崇明区2025年度政府网站工作年度报表2026-01-23",
+    "关于2026年度崇明区区级非物质文化遗产代表性传承人考评结果的公...2026-11-23",
+    "11月24日，上海市崇明公证处搬迁2026-11-20",
+    "上海市崇明区农民工工资保证金返还公示2026-11-18",
+    "崇明区2026年1-11月地方公共财政收支情况2026-12-02",
+    "关于横沙轮渡码头北侧海塘提标改造工程生态环境影响报告表的审批意见2026-12-01",
+    "关于崇明区新增一批官方兽医任命的通知2026-12-01",
+    "三届区委常委集体前往1929年中共崇明县委机关旧址，重温入党誓词、砥砺初心使命2026-11-27",
+    "三届区委常委会第一次会议召开2026-11-27",
+    "听！崇明各界热议新蓝图，同心启新程2026-11-27",
+    "以“头雁标准”推动党代会擘画蓝图落地落实！区委常委会举行专题学习研讨会2026-11-27",
+    "崇明各选区区、乡镇人大代表正式候选人与选区选民见面会陆续举行2026-11-13",
+    "喜迎党代会｜链上有支部，田里有奔头！来看崇明乡村的蜕变密码2026-11-09",
+    "崇明区政府结合办理落实工作，聚力发展花卉产业擦亮“美丽经济”底色2026-11-04",
+    "首届国家级帕克球巡回赛，为什么选择了崇明？2026-11-02",
+    "又一场生命接力在崇明上演2026-10-27",
+    "区党政领导2026年11月26日（周四）接待来访群众公示2026-11-25",
+    "区党政领导2026年11月19日（周四）接待来访群众公示2026-11-18",
+    "区党政领导2026年11月12日（周四）接待来访群众公示2026-11-11",
+    "区党政领导2026年11月5日（周四）接待来访群众公示2026-11-04",
+    "区党政领导2026年10月29日（周四）接待来访群众公示2026-10-28"
+   ],
+   "status": "drift",
+   "note": "known daily rotation 68649->68603B stable x2 (non-content); kw=0; no 中考 keywords"
+  }
+ ],
+ "new_data": false,
+ "notes": "quiet-watch(19d since 11-14) ENDED: 2027-cycle FIRST SIGNAL at city level — 沪教委基〔2026〕35号 2027年中招报名通知 (edu.sh.gov.cn 2026-12-02, listTime 12-03) reprinted on shmeea 03000/03100. Districts: no 中考 content changes; 嘉定 recovered; chronic failures unchanged (浦东 d31, 静安 d17, 杨浦 d25, 虹口 d32, 奉贤 d7)"
+}
