@@ -1,0 +1,202 @@
+{
+ "date": "2026-12-05",
+ "scrape_time": "2026-12-05T08:12:12",
+ "method": "curl",
+ "total_districts": 16,
+ "success_count": 10,
+ "failed_count": 6,
+ "partial_count": 0,
+ "districts": [
+  {
+   "name": "闵行",
+   "url": "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/xxgk_jyj_ywxx_8/List/list_0.htm",
+   "http_code": "200",
+   "bytes": 33221,
+   "sha256": "3a40388067039f70fbee9b165a761a737940009592ef817e41f4972ff594c816",
+   "status": "identical",
+   "items": [],
+   "note": "byte+sha(strip) identical to 2026-12-04; carry"
+  },
+  {
+   "name": "浦东",
+   "url": "https://www.pudong.gov.cn/jyj/",
+   "http_code": "412",
+   "bytes": 3133,
+   "sha256": "",
+   "status": "failed",
+   "items": [],
+   "note": "failed 412/3133B; chronic episode day32 (since 11-04); no retry per policy"
+  },
+  {
+   "name": "徐汇",
+   "url": "https://www.xuhui.gov.cn/zsks/egov/front2018/cat/216",
+   "http_code": "200",
+   "bytes": 11869,
+   "sha256": "2220c77155dfaf2ed8727cbc214e420c6ea1a179e5b6eee3dbd40b9bff2de80a",
+   "status": "identical",
+   "items": [],
+   "note": "byte+sha(strip) identical to 2026-12-04; carry"
+  },
+  {
+   "name": "黄浦",
+   "url": "https://zhaoban.hpe.cn",
+   "http_code": "200",
+   "bytes": 36492,
+   "sha256": "fa10b037a684823c21b1c3066d7403b8cd61dc78ff2717e15441f4d541e83ce5",
+   "status": "identical",
+   "items": [],
+   "note": "byte+sha(strip) identical to 2026-12-04; carry"
+  },
+  {
+   "name": "静安",
+   "url": "https://www.ja.edu.sh.cn/",
+   "http_code": "000",
+   "bytes": 0,
+   "sha256": "",
+   "status": "failed",
+   "items": [],
+   "note": "failed 000/0B; chronic episode day18 (since 11-17); no retry per policy"
+  },
+  {
+   "name": "杨浦",
+   "url": "https://www.shyp.gov.cn/shypq/jyj/",
+   "http_code": "404",
+   "bytes": 1107,
+   "sha256": "",
+   "status": "failed",
+   "items": [],
+   "note": "failed 404/1107B; chronic episode day26 (since 11-09); no retry per policy"
+  },
+  {
+   "name": "宝山",
+   "url": "https://www.bsedu.org.cn/baoshan/zkxx/index.jhtml",
+   "http_code": "200",
+   "bytes": 14854,
+   "sha256": "cf69f12ab72f61cb7d1e4e97ea515968373666b125692d3a5123947c75133a50",
+   "status": "identical",
+   "items": [],
+   "note": "byte+sha(strip) identical to 2026-12-04; carry"
+  },
+  {
+   "name": "嘉定",
+   "url": "https://www.jiading.gov.cn/jiaoyu/",
+   "http_code": "000",
+   "bytes": 0,
+   "sha256": "",
+   "status": "failed",
+   "items": [],
+   "note": "failed 000/0B; NEW 000 episode day1 (12-03 000 -> 12-04 recovered 200/54918B -> 12-05 000 again; flapping host); 3 attempts"
+  },
+  {
+   "name": "长宁",
+   "url": "https://kszx.chneic.sh.cn/IndexAction.action",
+   "http_code": "200",
+   "bytes": 29971,
+   "sha256": "d8cfc0950f2ddf7f1e0329a64ecdc29f3a3b3e76c880c0a21c3b693b9176162f",
+   "status": "drift",
+   "items": [],
+   "note": "byte/sha drift (29971->29971B) stable x2=False; anchors=67 kw_hits=3 | 2026年上海市高中学校“1至15志愿”统一招生录取分数线（长宁区） | 2026年中考投档缺额情况表(长宁区） | 2026年上海市高中学校“名额分配到校”招生录取最低分数线（长宁区）; token-churn family (jsessionid/date-widget): byte-equal 29971B, sha-diff between fetches expected; kw_hits all known city-sourced duplicates already in DB; items carried"
+  },
+  {
+   "name": "普陀",
+   "url": "https://kszx.pte.sh.cn",
+   "http_code": "200",
+   "bytes": 159,
+   "sha256": "b1a93719170203a53a7375f014667f239cf63a30a63756aa67622074ab9036ad",
+   "status": "identical",
+   "items": [],
+   "note": "byte+sha(strip) identical to 2026-12-04; carry"
+  },
+  {
+   "name": "虹口",
+   "url": "https://kszx.hongkouedu.com",
+   "http_code": "000",
+   "bytes": 0,
+   "sha256": "",
+   "status": "failed",
+   "items": [],
+   "note": "failed 000/0B; chronic episode day33 (since 11-02); no retry per policy"
+  },
+  {
+   "name": "松江",
+   "url": "https://zsb.sjedu.cn",
+   "http_code": "200",
+   "bytes": 2097,
+   "sha256": "1de7b613403b8fcb80784791c888943d7de7bdd81346d51a9a93fc1633c9b8fb",
+   "status": "identical",
+   "items": [],
+   "note": "byte+sha(strip) identical to 2026-12-04; carry"
+  },
+  {
+   "name": "金山",
+   "url": "https://www.jsedu.sh.cn",
+   "http_code": "200",
+   "bytes": 20789,
+   "sha256": "9c2f5f33bd721e9a77808e2d7223119c0a075ae3a755064e9ed3d4b100083078",
+   "status": "identical",
+   "items": [],
+   "note": "byte+sha(strip) identical to 2026-12-04; carry"
+  },
+  {
+   "name": "奉贤",
+   "url": "http://www.swzx.shfxjy.cn/",
+   "http_code": "000",
+   "bytes": 0,
+   "sha256": "",
+   "status": "failed",
+   "items": [],
+   "note": "failed 000/0B; chronic episode day8 (since 11-28); no retry per policy"
+  },
+  {
+   "name": "青浦",
+   "url": "https://kszx.qpedu.cn",
+   "http_code": "200",
+   "bytes": 15143,
+   "sha256": "c60d039eda93806e44b73f7685e9533dead98cc5e8308784698e194fe52000ce",
+   "status": "identical",
+   "items": [
+    {
+     "title": "中考中招",
+     "url": ""
+    },
+    {
+     "title": "录取查询",
+     "url": ""
+    },
+    {
+     "title": "转：上海市教育委员会关于2026年上海市高中阶段学校招生工作的若干意见",
+     "url": ""
+    },
+    {
+     "title": "2026年青浦区中考“跨区（跨入）考生”考后相关事宜注意事项",
+     "url": ""
+    },
+    {
+     "title": "2026年青浦区往届生、返沪生中考报名现场确认须知",
+     "url": ""
+    },
+    {
+     "title": "转：关于《2026年上海中考中招指南（报名篇、考试篇、信息篇）》一书发行的通知",
+     "url": ""
+    },
+    {
+     "title": "中考成绩查询",
+     "url": ""
+    }
+   ],
+   "note": "byte+sha(strip) identical to 2026-12-04; carry"
+  },
+  {
+   "name": "崇明",
+   "url": "https://www.shcm.gov.cn",
+   "http_code": "200",
+   "bytes": 68790,
+   "sha256": "497f840e361e192a333088b85e1a81a9f5cae5cacf89a645300f692d1549b55a",
+   "status": "drift",
+   "items": [],
+   "note": "byte/sha drift (68603->68790B) stable x2=True; anchors=95 kw_hits=0; known daily size rotation (non-content); kw=0"
+  }
+ ],
+ "new_data": false,
+ "notes": "Quiet watch: 8 identical, 2 known non-content drift (长宁 token-churn kw=3 all known duplicates, 崇明 daily rotation +187B kw=0), 6 failed (浦东 d32, 静安 d18, 杨浦 d26, 虹口 d33, 嘉定 NEW day1 flapping, 奉贤 d8). 0 中考 new items."
+}
