@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-09",
+ "scrape_time": "2026-12-09T08:06:46.647408",
+ "method": "curl",
+ "total_districts": 16,
+ "success_count": 10,
+ "failed_count": 6,
+ "partial_count": 0,
+ "districts": [
+  {
+   "name": "闵行",
+   "url": "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/xxgk_jyj_ywxx_8/List/list_0.htm",
+   "http_code": "200",
+   "bytes": 33340,
+   "sha256": "a1614a2be3d427d64686b7c873ae2fc4f9882b8c809e9b3ce163bb60e4e09604",
+   "status": "success",
+   "fetch_status": "identical",
+   "note": "byte+sha(strip) identical to 2026-12-08; carry",
+   "items": [],
+   "maxdate_20": "20261202",
+   "n2027": 2
+  },
+  {
+   "name": "浦东",
+   "url": "https://www.pudong.gov.cn/jyj/",
+   "http_code": "412",
+   "bytes": 3071,
+   "status": "failed",
+   "fetch_status": "failed",
+   "sha256": "",
+   "items": [],
+   "maxdate_20": "",
+   "n2027": 0,
+   "note": "failed 412/3071B x1 attempts; chronic episode day36 (continuing)"
+  },
+  {
+   "name": "徐汇",
+   "url": "https://www.xuhui.gov.cn/zsks/egov/front2018/cat/216",
+   "http_code": "200",
+   "bytes": 11869,
+   "sha256": "2220c77155dfaf2ed8727cbc214e420c6ea1a179e5b6eee3dbd40b9bff2de80a",
+   "status": "success",
+   "fetch_status": "identical",
+   "note": "byte+sha(strip) identical to 2026-12-08; carry",
+   "items": [],
+   "maxdate_20": "20250313",
+   "n2027": 0
+  },
+  {
+   "name": "黄浦",
+   "url": "https://zhaoban.hpe.cn",
+   "http_code": "200",
+   "bytes": 36440,
+   "sha256": "e1e4f98bd5c5bf935e10f5d2816d8fd21de2d750cf8766fb4877df413eaee1a2",
+   "status": "success",
+   "fetch_status": "identical",
+   "note": "byte+sha(strip) identical to 2026-12-08; carry",
+   "items": [],
+   "maxdate_20": "20261202",
+   "n2027": 5
+  },
+  {
+   "name": "静安",
+   "url": "https://www.ja.edu.sh.cn/",
+   "http_code": "000",
+   "bytes": 0,
+   "status": "failed",
+   "fetch_status": "failed",
+   "sha256": "",
+   "items": [],
+   "maxdate_20": "",
+   "n2027": 0,
+   "note": "failed 000/0B x2 attempts; chronic episode day22 (continuing)"
+  },
+  {
+   "name": "杨浦",
+   "url": "https://www.shyp.gov.cn/shypq/jyj/",
+   "http_code": "404",
+   "bytes": 1107,
+   "status": "failed",
+   "fetch_status": "failed",
+   "sha256": "",
+   "items": [],
+   "maxdate_20": "",
+   "n2027": 0,
+   "note": "failed 404/1107B x1 attempts; chronic episode day30 (continuing)"
+  },
+  {
+   "name": "宝山",
+   "url": "https://www.bsedu.org.cn/baoshan/zkxx/index.jhtml",
+   "http_code": "200",
+   "bytes": 14854,
+   "sha256": "cf69f12ab72f61cb7d1e4e97ea515968373666b125692d3a5123947c75133a50",
+   "status": "success",
+   "fetch_status": "identical",
+   "note": "byte+sha(strip) identical to 2026-12-08; carry",
+   "items": [],
+   "maxdate_20": "",
+   "n2027": 0
+  },
+  {
+   "name": "嘉定",
+   "url": "https://www.jiading.gov.cn/jiaoyu/",
+   "http_code": "000",
+   "bytes": 0,
+   "status": "failed",
+   "fetch_status": "failed",
+   "sha256": "",
+   "items": [],
+   "maxdate_20": "",
+   "n2027": 0,
+   "note": "state flip: was 200/55222B on 12-08, now 000/0B x2 attempts; episode day 1"
+  },
+  {
+   "name": "长宁",
+   "url": "https://kszx.chneic.sh.cn/IndexAction.action",
+   "http_code": "200",
+   "bytes": 29971,
+   "sha256": "e5aecab724ffa659e79500691954216ddad5c329ec7034bd40391dbb27195de4",
+   "status": "success",
+   "fetch_status": "token_churn",
+   "note": "byte-equal 29971B, sha(strip) drift vs baseline; token churn, items carried",
+   "items": [],
+   "maxdate_20": "20261120",
+   "n2027": 4
+  },
+  {
+   "name": "普陀",
+   "url": "https://kszx.pte.sh.cn",
+   "http_code": "200",
+   "bytes": 159,
+   "sha256": "b1a93719170203a53a7375f014667f239cf63a30a63756aa67622074ab9036ad",
+   "status": "success",
+   "fetch_status": "identical",
+   "note": "byte+sha(strip) identical to 2026-12-08; carry",
+   "items": [],
+   "maxdate_20": "",
+   "n2027": 0
+  },
+  {
+   "name": "虹口",
+   "url": "https://kszx.hongkouedu.com",
+   "http_code": "000",
+   "bytes": 0,
+   "status": "failed",
+   "fetch_status": "failed",
+   "sha256": "",
+   "items": [],
+   "maxdate_20": "",
+   "n2027": 0,
+   "note": "failed 000/0B x2 attempts; chronic episode day37 (continuing)"
+  },
+  {
+   "name": "松江",
+   "url": "https://zsb.sjedu.cn",
+   "http_code": "200",
+   "bytes": 2097,
+   "sha256": "1de7b613403b8fcb80784791c888943d7de7bdd81346d51a9a93fc1633c9b8fb",
+   "status": "success",
+   "fetch_status": "identical",
+   "note": "byte+sha(strip) identical to 2026-12-08; carry",
+   "items": [],
+   "maxdate_20": "",
+   "n2027": 0
+  },
+  {
+   "name": "金山",
+   "url": "https://www.jsedu.sh.cn",
+   "http_code": "200",
+   "bytes": 20789,
+   "sha256": "9c2f5f33bd721e9a77808e2d7223119c0a075ae3a755064e9ed3d4b100083078",
+   "status": "success",
+   "maxdate_20": "",
+   "n2027": 0,
+   "note": "drift +20789B vs 12-08 (0B->20789B), stable x2; n2027 0->0 unchanged-adjacent, no zhongkao ctx, benign rotation",
+   "fetch_status": "drift-verified"
+  },
+  {
+   "name": "奉贤",
+   "url": "http://www.swzx.shfxjy.cn/",
+   "http_code": "000",
+   "bytes": 0,
+   "status": "failed",
+   "fetch_status": "failed",
+   "sha256": "",
+   "items": [],
+   "maxdate_20": "",
+   "n2027": 0,
+   "note": "failed 000/0B x2 attempts; chronic episode day12 (continuing)"
+  },
+  {
+   "name": "青浦",
+   "url": "https://kszx.qpedu.cn",
+   "http_code": "200",
+   "bytes": 15143,
+   "sha256": "c60d039eda93806e44b73f7685e9533dead98cc5e8308784698e194fe52000ce",
+   "status": "success",
+   "maxdate_20": "20260227",
+   "n2027": 2,
+   "note": "drift +7404B vs 12-08 (7739B->15143B), stable x2; n2027 0->2; ctx: [2027] xx/524356.htm\" target=\"_blank\" title=\"2027年高考现场确认须知（个别报名）\">2027年高考现场确认须知（个别报名）</a> < | [2027] =\"_blank\" title=\"2027年高考现场确认须知（个别报名）\">2027年高考现场确认须知（个别报名）</a> </li> | [中考] <h3><a href=\"/info/iIndex.jsp?cat_id=16938\" title=\"中考中招\">中考中招</a></h3> <ul class=\"sub\" style=\"dis | [中考] <h3><a href=\"/info/iIndex.jsp?cat_id=16938\" title=\"中考中招\">中考中招</a></h3> <ul class=\"sub\" style=\"display: | [中考] <li><a href=\"/info/iList.jsp?cat_id=16944\" title=\"中考\">中考</a></li>; shqp.gov.cn/edu/ probe: 200/25683B",
+   "fetch_status": "drift-NEW-CANDIDATE",
+   "ctx": [
+    "[2027] xx/524356.htm\" target=\"_blank\" title=\"2027年高考现场确认须知（个别报名）\">2027年高考现场确认须知（个别报名）</a> <",
+    "[2027] =\"_blank\" title=\"2027年高考现场确认须知（个别报名）\">2027年高考现场确认须知（个别报名）</a> </li>",
+    "[中考] <h3><a href=\"/info/iIndex.jsp?cat_id=16938\" title=\"中考中招\">中考中招</a></h3> <ul class=\"sub\" style=\"dis",
+    "[中考] <h3><a href=\"/info/iIndex.jsp?cat_id=16938\" title=\"中考中招\">中考中招</a></h3> <ul class=\"sub\" style=\"display:",
+    "[中考] <li><a href=\"/info/iList.jsp?cat_id=16944\" title=\"中考\">中考</a></li>",
+    "[中考] <li><a href=\"/info/iList.jsp?cat_id=16944\" title=\"中考\">中考</a></li>",
+    "[中考] 7.htm\" target=\"_blank\" title=\"2026年青浦区中考“跨区（跨入）考生” 考后相关事宜注意事项\">2026年青浦区中考“跨区（跨入）考生” 考后相关事宜注意事项</a>",
+    "[中考] title=\"2026年青浦区中考“跨区（跨入）考生” 考后相关事宜注意事项\">2026年青浦区中考“跨区（跨入）考生” 考后相关事宜注意事项</a> </li>",
+    "[中考] target=\"_blank\" title=\"2026年青浦区往届生、返沪生中考报名现场确认须知\">2026年青浦区往届生、返沪生中考报名现场确认须知</a> </",
+    "[中考] title=\"2026年青浦区往届生、返沪生中考报名现场确认须知\">2026年青浦区往届生、返沪生中考报名现场确认须知</a> </li> <!--"
+   ],
+   "items": [
+    {
+     "title": "[2027] xx/524356.htm\" target=\"_blank\" title=\"2027年高考现场确认须知（个别报名）\">2027年高考现场确认须知（个别报名）</a> <",
+     "url": "https://kszx.qpedu.cn",
+     "date": "20260227"
+    },
+    {
+     "title": "[2027] =\"_blank\" title=\"2027年高考现场确认须知（个别报名）\">2027年高考现场确认须知（个别报名）</a> </li>",
+     "url": "https://kszx.qpedu.cn",
+     "date": "20260227"
+    },
+    {
+     "title": "[中考] <h3><a href=\"/info/iIndex.jsp?cat_id=16938\" title=\"中考中招\">中考中招</a></h3> <ul class=\"sub\" style=\"dis",
+     "url": "https://kszx.qpedu.cn",
+     "date": "20260227"
+    },
+    {
+     "title": "[中考] <h3><a href=\"/info/iIndex.jsp?cat_id=16938\" title=\"中考中招\">中考中招</a></h3> <ul class=\"sub\" style=\"display:",
+     "url": "https://kszx.qpedu.cn",
+     "date": "20260227"
+    },
+    {
+     "title": "[中考] <li><a href=\"/info/iList.jsp?cat_id=16944\" title=\"中考\">中考</a></li>",
+     "url": "https://kszx.qpedu.cn",
+     "date": "20260227"
+    },
+    {
+     "title": "[中考] <li><a href=\"/info/iList.jsp?cat_id=16944\" title=\"中考\">中考</a></li>",
+     "url": "https://kszx.qpedu.cn",
+     "date": "20260227"
+    }
+   ]
+  },
+  {
+   "name": "崇明",
+   "url": "https://www.shcm.gov.cn",
+   "http_code": "200",
+   "bytes": 68921,
+   "sha256": "09eb067117ee9d78a27a13d61c55704e6d9ddbca418dc800fef84c121f33222b",
+   "status": "success",
+   "maxdate_20": "20261208",
+   "n2027": 2,
+   "note": "drift -39B vs 12-08 (68960B->68921B), stable x2; daily gov-news rotation, benign",
+   "fetch_status": "drift-verified"
+  }
+ ],
+ "new_data": true,
+ "notes": "",
+ "new_items": []
+}
