@@ -109,7 +109,7 @@
    "items": [],
    "maxdate_20": "",
    "n2027": 0,
-   "note": "state flip: was 200/55222B on 12-08, now 000/0B x2 attempts; episode day 1"
+   "note": "failed 000/0B x6 attempts across two passes (main run x2 + retry x4 over ~3min); known flapping host (12-08 also had mid-run 000s, 12-03/12-05 000 episodes); server-side transient, non-content; episode day 1 (12-08 ended 200/55222B)"
   },
   {
    "name": "长宁",
@@ -172,7 +172,7 @@
    "status": "success",
    "maxdate_20": "",
    "n2027": 0,
-   "note": "drift +20789B vs 12-08 (0B->20789B), stable x2; n2027 0->0 unchanged-adjacent, no zhongkao ctx, benign rotation",
+   "note": "recovery: 12-08 301->/jsedu redirect episode (day1) ENDED; now 200/20789B stable x2 = exact 12-07 pre-flip size on OLD URL; migration aborted/never completed; no URL migration needed; recovered-verified, no new data",
    "fetch_status": "drift-verified"
   },
   {
@@ -197,52 +197,9 @@
    "status": "success",
    "maxdate_20": "20260227",
    "n2027": 2,
-   "note": "drift +7404B vs 12-08 (7739B->15143B), stable x2; n2027 0->2; ctx: [2027] xx/524356.htm\" target=\"_blank\" title=\"2027年高考现场确认须知（个别报名）\">2027年高考现场确认须知（个别报名）</a> < | [2027] =\"_blank\" title=\"2027年高考现场确认须知（个别报名）\">2027年高考现场确认须知（个别报名）</a> </li> | [中考] <h3><a href=\"/info/iIndex.jsp?cat_id=16938\" title=\"中考中招\">中考中招</a></h3> <ul class=\"sub\" style=\"dis | [中考] <h3><a href=\"/info/iIndex.jsp?cat_id=16938\" title=\"中考中招\">中考中招</a></h3> <ul class=\"sub\" style=\"display: | [中考] <li><a href=\"/info/iList.jsp?cat_id=16944\" title=\"中考\">中考</a></li>; shqp.gov.cn/edu/ probe: 200/25683B",
-   "fetch_status": "drift-NEW-CANDIDATE",
-   "ctx": [
-    "[2027] xx/524356.htm\" target=\"_blank\" title=\"2027年高考现场确认须知（个别报名）\">2027年高考现场确认须知（个别报名）</a> <",
-    "[2027] =\"_blank\" title=\"2027年高考现场确认须知（个别报名）\">2027年高考现场确认须知（个别报名）</a> </li>",
-    "[中考] <h3><a href=\"/info/iIndex.jsp?cat_id=16938\" title=\"中考中招\">中考中招</a></h3> <ul class=\"sub\" style=\"dis",
-    "[中考] <h3><a href=\"/info/iIndex.jsp?cat_id=16938\" title=\"中考中招\">中考中招</a></h3> <ul class=\"sub\" style=\"display:",
-    "[中考] <li><a href=\"/info/iList.jsp?cat_id=16944\" title=\"中考\">中考</a></li>",
-    "[中考] <li><a href=\"/info/iList.jsp?cat_id=16944\" title=\"中考\">中考</a></li>",
-    "[中考] 7.htm\" target=\"_blank\" title=\"2026年青浦区中考“跨区（跨入）考生” 考后相关事宜注意事项\">2026年青浦区中考“跨区（跨入）考生” 考后相关事宜注意事项</a>",
-    "[中考] title=\"2026年青浦区中考“跨区（跨入）考生” 考后相关事宜注意事项\">2026年青浦区中考“跨区（跨入）考生” 考后相关事宜注意事项</a> </li>",
-    "[中考] target=\"_blank\" title=\"2026年青浦区往届生、返沪生中考报名现场确认须知\">2026年青浦区往届生、返沪生中考报名现场确认须知</a> </",
-    "[中考] title=\"2026年青浦区往届生、返沪生中考报名现场确认须知\">2026年青浦区往届生、返沪生中考报名现场确认须知</a> </li> <!--"
-   ],
-   "items": [
-    {
-     "title": "[2027] xx/524356.htm\" target=\"_blank\" title=\"2027年高考现场确认须知（个别报名）\">2027年高考现场确认须知（个别报名）</a> <",
-     "url": "https://kszx.qpedu.cn",
-     "date": "20260227"
-    },
-    {
-     "title": "[2027] =\"_blank\" title=\"2027年高考现场确认须知（个别报名）\">2027年高考现场确认须知（个别报名）</a> </li>",
-     "url": "https://kszx.qpedu.cn",
-     "date": "20260227"
-    },
-    {
-     "title": "[中考] <h3><a href=\"/info/iIndex.jsp?cat_id=16938\" title=\"中考中招\">中考中招</a></h3> <ul class=\"sub\" style=\"dis",
-     "url": "https://kszx.qpedu.cn",
-     "date": "20260227"
-    },
-    {
-     "title": "[中考] <h3><a href=\"/info/iIndex.jsp?cat_id=16938\" title=\"中考中招\">中考中招</a></h3> <ul class=\"sub\" style=\"display:",
-     "url": "https://kszx.qpedu.cn",
-     "date": "20260227"
-    },
-    {
-     "title": "[中考] <li><a href=\"/info/iList.jsp?cat_id=16944\" title=\"中考\">中考</a></li>",
-     "url": "https://kszx.qpedu.cn",
-     "date": "20260227"
-    },
-    {
-     "title": "[中考] <li><a href=\"/info/iList.jsp?cat_id=16944\" title=\"中考\">中考</a></li>",
-     "url": "https://kszx.qpedu.cn",
-     "date": "20260227"
-    }
-   ]
+   "note": "recovery: 12-08 was 504/7739B error; now 200/15143B stable x2, sha c60d039eda93 = EXACT 12-04/12-05 exam-center baseline (and 11-28); 11-29 baihexiaoxx takeover long reverted; n2027=2 = known 2027-gaokao-xianchang-queren links (GAOKAO, not zhongkao); zhongkao hits = nav nodes only; recovered-verified, no new data",
+   "fetch_status": "drift-verified",
+   "items": []
   },
   {
    "name": "崇明",
@@ -257,7 +214,7 @@
    "fetch_status": "drift-verified"
   }
  ],
- "new_data": true,
- "notes": "",
+ "new_data": false,
+ "notes": "No new data. False-candidate pass corrected: 金山 recovered to 12-07 content (redirect saga over), 青浦 recovered to 12-05 exam-center baseline sha (504 self-healed), 嘉定 known flapping host 000 x6. Chronic: 浦东 412 d36, 静安 000 d22, 杨浦 404 d30, 虹口 000 d37, 奉贤 000 d12. City 7/7 identical.",
  "new_items": []
 }
