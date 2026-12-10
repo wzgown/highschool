@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>
+招考信息 - 宝山教育信息网</title>
+<link rel="stylesheet" href="/r/cms/www/front/bootstrap-3.3.2-dist/css/bootstrap.css" />
+<link rel="stylesheet" href="/r/cms/www/front/css/swiper.min.css" />
+<link rel="stylesheet" href="/r/cms/www/front/css/style.css" />
+<script src="/r/cms/jquery.js" type="text/javascript"></script>
+<script src="/r/cms/www/front/bootstrap-3.3.2-dist/js/bootstrap.min.js"></script>
+<script src="/r/cms/www/front/js/swiper.min.js"></script>
+<script src="/r/cms/front.js" type="text/javascript"></script>
+<!--新增漂浮窗广告-->
+<script src="/r/cms/www/front/js/move_port.js"></script>
+
+<!--[if lt IE 9]>
+	<script src="/r/cms/www/front/bootstrap-3.3.2-dist/js/html5shiv.min.js"> </script>
+	<script src="/r/cms/www/front/bootstrap-3.3.2-dist/js/respond.min.js"> </script>
+<![endif]-->
+</head>
+<body>
+<div class="indexTopBox">
+		<div class="container topContainer">
+			<div class="logoBox">
+				<img src="/r/cms/www/front/images/logo.png" alt="" />
+			</div>
+			<div class="bannerSwfBox">
+				<embed src="/r/cms/www/front/images/banner.swf" class="swfBox" type="application/x-shockwave-flash" quality="high" wmode="transparent" />
+			</div>
+		</div>
+	</div>
+<div class="guiderBox navbar">
+	<div class="container">
+		<div class="navbar-header">
+			<button type="button" class="navbar-toggle" data-toggle="collapse"
+				data-target="#example-navbar-collapse">
+				<span class="sr-only"> 切换导航 </span> <span class="icon-bar"> </span>
+				<span class="icon-bar"> </span> <span class="icon-bar"> </span>
+			</button>
+			<a class="navbar-brand" href="/"> 宝山教育信息网</a>
+		</div>
+		<div class="collapse navbar-collapse" id="example-navbar-collapse">
+			<ul class="nav navbar-nav" id="navBarBox">
+				<li><a href="/baoshan/index.jhtml"  >首页</a></li>
+						<li>
+							<a href="http://www.bsedu.org.cn/baoshan/bjdt/index.jhtml"      >宝教动态</a>
+						</li>
+						<li>
+							<a href="http://www.bsedu.org.cn/baoshan/bjtz/index.jhtml"      >宝教通知</a>
+						</li>
+						<li>
+							<a href="http://www.bsedu.org.cn/baoshan/dcwj.jhtml"      >调查问卷</a>
+						</li>
+						<li>
+							<a href="http://www.bsedu.org.cn/baoshan/zszl/index.jhtml"   class= "active"     >招生专栏</a>
+						</li>
+						<li>
+							<a href="http://www.bsedu.org.cn/baoshan/map.jhtml"      >宝教地图</a>
+						</li>
+			</ul>
+			<div class="navSearchBox">
+
+        <!--登录-->
+     	<!--<a href="https://login.bsedu.org.cn/platform/app/login.php?url=http://121.52.219.125:9048/loginSuccess/.jspx" class="navSearchBtn navLoginBtn">登录</a>-->
+				<a id="login"  href = "javascript:void(0);" class="navSearchBtn navLoginBtn">登录</a>
+					<form action="/search.jspx"  name="searchForm" id="searchForm">
+        <input type="hidden" name="token" id="token" value="" />
+        <input type="button" class="navSearchBtn" onclick="query()" value="搜索"  >
+        <input type="text" name="q" value=""   maxlength="50" class="form-control searchInput" >
+        </form>
+								
+			</div>
+		</div>
+	</div>
+</div>
+
+<script>
+
+function query(){
+	$.post("/createToken.jspx", {}, function(data) {
+		$("#token").val(data.token);
+		$("#searchForm").submit();
+	}, "json");
+}
+
+$("#logout").click(function () {
+    var url = 'https://login.bsedu.org.cn/platform/app/logout_do.php?url=';
+    var host = 'https://'+window.location.host;
+    var callback = host+'/logout.jspx?returnUrl='+host+'/baoshan/index.jhtml';
+	window.location.href=url+encodeURIComponent(callback);
+
+});
+
+
+$("#login").click(function () {
+    var url = 'https://login.bsedu.org.cn/platform/app/login.php?url=';
+    var host = 'https://'+window.location.host;
+    var callback = host+'/loginSuccess/.jspx?siteId=1';
+    window.location.href=url+encodeURIComponent(callback);
+
+});
+
+
+
+
+
+
+$(function() {
+    var userName = $("#loginUser").val();
+    if(userName!=''){
+        localStorage.setItem('userName',userName);
+	}
+});
+
+</script>
+	<div class="conBoxWrap">
+		<div class="container">
+			<div class="positonBox">
+				<div class="positonBox">
+					<span>您现在的位置：</span><a href="/">首页</a>>>  <a href='http://www.bsedu.org.cn/baoshan/zszl/index.jhtml'>招生专栏</a>  >>   <a href='http://www.bsedu.org.cn/baoshan/zkxx/index.jhtml'>招考信息</a>  
+				</div>
+			</div>
+			<div class="col-sm-3">
+				<div class="slideLeftBox">
+						<h3>招考信息</h3>
+					<ul>
+								<li ><a href="http://www.bsedu.org.cn/baoshan/zhgz/index.jhtml">综合工作</a></li> 
+								<li ><a href="http://www.bsedu.org.cn/baoshan/yeyzs/index.jhtml">幼儿园招生</a></li> 
+								<li ><a href="http://www.bsedu.org.cn/baoshan/xxzs/index.jhtml">小学招生</a></li> 
+								<li ><a href="http://www.bsedu.org.cn/baoshan/czzs/index.jhtml">初中招生</a></li> 
+								<li ><a href="http://www.bsedu.org.cn/baoshan/gzzs/index.jhtml">高中招生</a></li> 
+								<li ><a href="http://www.bsedu.org.cn/baoshan/gkzs/index.jhtml">高考招生</a></li> 
+							</ul>
+				</div>
+			</div>
+			<div class="rightConListBox col-sm-9">
+				<div class="newListWrap">
+					<div class="listTitBox">
+						<h3>招考信息</h3>
+						<span class="curLine"></span>
+					</div>
+					<div class="newsConList">
+						<ul>
+ 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gzzs/145860.jhtml">
+									关于2026年宝山区中考无录取去向考生征求志愿的通知 </a> <span
+								class="dateBox">2026-07-23</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gzzs/145859.jhtml">
+									2026年上海市中职校“1至15志愿”统一招生录取最低分数线（宝山区） </a> <span
+								class="dateBox">2026-07-23</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gzzs/145858.jhtml">
+									2026年上海市高中学校“1至15志愿”统一招生录取最低分数线（宝山区） </a> <span
+								class="dateBox">2026-07-23</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gzzs/145825.jhtml">
+									2026年中考跨入宝山区的外区考生领取招生计划递交档案的通知 </a> <span
+								class="dateBox">2026-06-05</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gzzs/145810.jhtml">
+									2026年上海市初中学业水平考试考点安排表 </a> <span
+								class="dateBox">2026-06-01</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gzzs/145808.jhtml">
+									2026年上海市高中名额分配到区、到校招生计划 （宝山区） </a> <span
+								class="dateBox">2026-05-31</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gkzs/145785.jhtml">
+									上海市2026年普通高校招生全国统一考试考点安排 </a> <span
+								class="dateBox">2026-05-18</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gzzs/145761.jhtml">
+									2026年中考跨入宝山区的外区考生的注意事项 </a> <span
+								class="dateBox">2026-05-11</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gkzs/145678.jhtml">
+									2026年高中学业等级性考试考点安排 </a> <span
+								class="dateBox">2026-04-22</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gkzs/145076.jhtml">
+									 2026年春考（外语1考）考点安排表  </a> <span
+								class="dateBox">2025-12-15</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gzzs/144359.jhtml">
+									关于2025年宝山区中考无录取去向考生征求志愿的通知 </a> <span
+								class="dateBox">2025-07-17</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gzzs/144358.jhtml">
+									2025年上海市中职校“1至15志愿”统一招生录取最低分数线（宝山区） </a> <span
+								class="dateBox">2025-07-17</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gzzs/144357.jhtml">
+									2025年上海市高中学校“1至15志愿”统一招生录取最低分数线（宝山区） </a> <span
+								class="dateBox">2025-07-17</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gzzs/144151.jhtml">
+									2025年中考跨入宝山区的外区考生领取招生计划递交档案的通知 </a> <span
+								class="dateBox">2025-05-30</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gzzs/144140.jhtml">
+									2025年上海市高中名额分配到区、到校招生计划 （宝山区） </a> <span
+								class="dateBox">2025-05-29</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gzzs/144069.jhtml">
+									2025年上海市初中学业水平考试考点安排表 </a> <span
+								class="dateBox">2025-05-21</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gkzs/144068.jhtml">
+									 2025年上海市普通高校招生文化考试考点安排  </a> <span
+								class="dateBox">2025-05-21</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gzzs/143986.jhtml">
+									2025年中考跨入宝山区的外区考生的注意事项 </a> <span
+								class="dateBox">2025-05-08</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gkzs/143872.jhtml">
+									2025年高中学业等级性考试考点安排表 </a> <span
+								class="dateBox">2025-04-22</span> <span
+								class="authorBox"> 招生办 </span></li> 							<li><span class="circleIcon"></span> <a href="http://www.bsedu.org.cn/baoshan/gkzs/143123.jhtml">
+									2025年春考（外语1考）考点安排表 </a> <span
+								class="dateBox">2024-12-18</span> <span
+								class="authorBox"> 招生办 </span></li>  <div class="page-large">
+      <div style="display:inline-block;">
+   	 				<a class="Num on" href="#" onclick="location.href='index.jhtml'">1</a>
+				<a class="Num" href="#" onclick="location.href='index_2.jhtml'">2</a>
+				<a class="Num" href="#" onclick="location.href='index_3.jhtml'">3</a>
+				<a class="Num" href="#" onclick="location.href='index_4.jhtml'">4</a>
+				<a class="Num" href="#" onclick="location.href='index_5.jhtml'">5</a>
+		     <a class="Num none">...</a>
+		     <a class="Num" href="#" onclick="location.href='index_34.jhtml'">34</a>
+     <a class="next-page" href="#" onclick="location.href='index_2.jhtml'"></a>
+      </div>
+</div>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="footerBox"><div class="container">
+				<div class="footerLeftBox">
+					<ul>
+						<!--<li>
+							<a href="#"><img src="/r/cms/www/front/images/foot-dzjgImg.png" alt=""></a>
+							<a href="#"><img src="/r/cms/www/front/images/shjbzx.jpg" alt=""></a>
+						</li>
+-->
+						<li><a href="http://beian.miit.gov.cn"><img src="/r/cms/www/front/images/t31.gif" alt=""></a>
+							<p>沪ICP备<br/>10030286号-3</p>
+						</li>
+						<!--<li><a href="#"><img src="/r/cms/www/front/images/t31.gif" alt=""></a>
+							<p>沪教Y2</br>-20100037号</p>
+						</li>
+						<li><a href="#"><img src="/r/cms/www/front/images/foot-findSite.png" alt=""></a></li>
+                                               -->
+					</ul>
+				</div>
+				<div class="footerRightBox">
+						<!--<p>-->
+            <!--<a href="#">网站主页</a>-->
+            <!--<a onclick="SetHome(window.location)" href="javascript:void(0)">设为首页</a>-->
+            <!--<a onclick="AddFavorite(window.location,document.title)" href="javascript:void(0)">加入收藏</a>-->
+            <!--<a href="#">网站介绍</a>-->
+            <!--<a href="#">网站声明</a>-->
+            <!--<a href="">网站地图</a>-->
+        <!--</p>-->
+        <p>上海市宝山区教育学院 Copyright 2018 Shanghai Baoshan District Education Institute All Right Reserverd</p>
+        <p>地址：宝山区宝林路29号 邮政编码：201999 不良信息举报电话：36210838 </p>
+        <p>工作时间：周一至周五：8:30-11:00,13:00-17:00 <img src="/r/cms/www/front/images/gonganIcon.png" alt="">沪公网安备 31011302004818号<a href="https://xyt.xcc.cn/getpcInfo?sn=1967795248474017792&language=CN&certType=8&url=www.bsedu.org.cn"><embed src="/www.bsedu.org.cn.svg"width="103" height="38" type="image/svg+xml" pluginspage="//www.adobe.com/svg/viewer/install/"/></a>
+</p>
+        
+				</div>
+			</div>
+<script type="text/javascript" language="javascript">
+    //加入收藏
+    function AddFavorite(sURL, sTitle) {
+        sURL =encodeURI(sURL);
+        try{
+            window.external.addFavorite(sURL, sTitle);
+        }catch(e) {
+            try{
+                window.sidebar.addPanel(sTitle, sURL, "");
+            }catch (e){
+                alert("您的浏览器不支持自动加入收藏功能，请使用Ctrl+D进行添加，或手动在浏览器里进行设置！");
+            }
+        }
+    }
+
+    //设为首页
+    function SetHome(url){
+        if (document.all) {
+            document.body.style.behavior='url(#default#homepage)';
+            document.body.setHomePage(url);
+        }else{
+            alert("您的浏览器不支持自动设置页面为首页功能，请您手动在浏览器里设置该页面为首页！");
+        }
+    }
+</script>
+</div>
+	<script>
+		$(function() {
+		})
+	</script>
+</body>
+
+</html>

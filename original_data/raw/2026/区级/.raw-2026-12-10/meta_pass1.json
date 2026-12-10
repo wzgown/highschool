@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "city-03000": {
+   "url": "https://www.shmeea.edu.cn/page/03000/",
+   "http_code": "200",
+   "size": 14310,
+   "exitcode": 0,
+   "sha256": "bf805270633f058868bf97c548473269cfe7e5ba7e5dc0934fd99ec6a74e3b6b",
+   "body_len": 14310,
+   "err": ""
+  },
+  "city-03100": {
+   "url": "https://www.shmeea.edu.cn/page/03100/",
+   "http_code": "200",
+   "size": 10038,
+   "exitcode": 0,
+   "sha256": "19d217019031de04916ce8be1768351f298c95680ecc164900711312e95fb236",
+   "body_len": 10038,
+   "err": ""
+  },
+  "city-03200": {
+   "url": "https://www.shmeea.edu.cn/page/03200/",
+   "http_code": "200",
+   "size": 9893,
+   "exitcode": 0,
+   "sha256": "d76b969b06283a4726e06932c600e41e6b9930e2abbd972d6aed196bd6ae74aa",
+   "body_len": 9893,
+   "err": ""
+  },
+  "city-03300": {
+   "url": "https://www.shmeea.edu.cn/page/03300/",
+   "http_code": "200",
+   "size": 8667,
+   "exitcode": 0,
+   "sha256": "821fa2cdf3a1145e9baa6a5aa4a49232b8669066d1808c8ff299e8ad337cdaa9",
+   "body_len": 8667,
+   "err": ""
+  },
+  "city-03400": {
+   "url": "https://www.shmeea.edu.cn/page/03400/",
+   "http_code": "200",
+   "size": 8560,
+   "exitcode": 0,
+   "sha256": "46177eab256b5ffaf7d115ae98e8d6f3ff12e2db66f1d2c7d5c319792fd59c0c",
+   "body_len": 8560,
+   "err": ""
+  },
+  "city-03500": {
+   "url": "https://www.shmeea.edu.cn/page/03500/",
+   "http_code": "200",
+   "size": 8658,
+   "exitcode": 0,
+   "sha256": "534bde759eaa0af161a42d2dda6ea6e380df725e9a5b06ebbe9cef483a2e3d68",
+   "body_len": 8658,
+   "err": ""
+  },
+  "city-03600": {
+   "url": "https://www.shmeea.edu.cn/page/03600/",
+   "http_code": "200",
+   "size": 8809,
+   "exitcode": 0,
+   "sha256": "e6532b5cc4a26c3683bb618575ddc70c937112fc8c4f76730d38cb129c446e56",
+   "body_len": 8809,
+   "err": ""
+  },
+  "dist-闵行": {
+   "url": "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/xxgk_jyj_ywxx_8/List/list_0.htm",
+   "http_code": "200",
+   "size": 33340,
+   "exitcode": 0,
+   "sha256": "a1614a2be3d427d64686b7c873ae2fc4f9882b8c809e9b3ce163bb60e4e09604",
+   "body_len": 33340,
+   "err": ""
+  },
+  "dist-徐汇": {
+   "url": "https://www.xuhui.gov.cn/zsks/egov/front2018/cat/216",
+   "http_code": "200",
+   "size": 11869,
+   "exitcode": 0,
+   "sha256": "2220c77155dfaf2ed8727cbc214e420c6ea1a179e5b6eee3dbd40b9bff2de80a",
+   "body_len": 11869,
+   "err": ""
+  },
+  "dist-黄浦": {
+   "url": "https://zhaoban.hpe.cn",
+   "http_code": "200",
+   "size": 36440,
+   "exitcode": 0,
+   "sha256": "e1e4f98bd5c5bf935e10f5d2816d8fd21de2d750cf8766fb4877df413eaee1a2",
+   "body_len": 36440,
+   "err": ""
+  },
+  "dist-宝山": {
+   "url": "https://www.bsedu.org.cn/baoshan/zkxx/index.jhtml",
+   "http_code": "200",
+   "size": 14854,
+   "exitcode": 0,
+   "sha256": "cf69f12ab72f61cb7d1e4e97ea515968373666b125692d3a5123947c75133a50",
+   "body_len": 14854,
+   "err": ""
+  },
+  "dist-长宁": {
+   "url": "https://kszx.chneic.sh.cn/IndexAction.action",
+   "http_code": "200",
+   "size": 29971,
+   "exitcode": 0,
+   "sha256": "52335a06bce89020eed5135e4612e48e33a394a786f85366bc7a8e0c6c6f6b5f",
+   "body_len": 29971,
+   "err": ""
+  },
+  "dist-普陀": {
+   "url": "https://kszx.pte.sh.cn",
+   "http_code": "200",
+   "size": 159,
+   "exitcode": 0,
+   "sha256": "b1a93719170203a53a7375f014667f239cf63a30a63756aa67622074ab9036ad",
+   "body_len": 159,
+   "err": ""
+  },
+  "dist-松江": {
+   "url": "https://zsb.sjedu.cn",
+   "http_code": "200",
+   "size": 2097,
+   "exitcode": 0,
+   "sha256": "1de7b613403b8fcb80784791c888943d7de7bdd81346d51a9a93fc1633c9b8fb",
+   "body_len": 2097,
+   "err": ""
+  },
+  "dist-金山": {
+   "url": "https://www.jsedu.sh.cn",
+   "http_code": "301",
+   "size": 0,
+   "exitcode": 28,
+   "sha256": "",
+   "body_len": 0,
+   "err": ""
+  },
+  "dist-青浦": {
+   "url": "https://kszx.qpedu.cn",
+   "http_code": "200",
+   "size": 15143,
+   "exitcode": 0,
+   "sha256": "c60d039eda93806e44b73f7685e9533dead98cc5e8308784698e194fe52000ce",
+   "body_len": 15143,
+   "err": ""
+  },
+  "dist-崇明": {
+   "url": "https://www.shcm.gov.cn",
+   "http_code": "200",
+   "size": 69111,
+   "exitcode": 0,
+   "sha256": "9524082b7d9ddb9e62ed9fd2377aec231d25d26663eedfe9a984394fdc7ac21a",
+   "body_len": 69111,
+   "err": ""
+  }
+ },
+ "pending": [],
+ "pass1_elapsed": 19
+}

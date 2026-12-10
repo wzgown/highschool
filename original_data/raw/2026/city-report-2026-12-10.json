@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-10",
+  "scrape_time": "2026-12-10T08:12:40",
+  "method": "curl",
+  "run_number": 91,
+  "pages": [
+    {
+      "page": "03000",
+      "url": "https://www.shmeea.edu.cn/page/03000/",
+      "http_code": "200",
+      "bytes": 14310,
+      "prev_bytes": 14304,
+      "prev_sha256": "292d799ea90559eb",
+      "sha256": "bf805270633f058868bf97c548473269cfe7e5ba7e5dc0934fd99ec6a74e3b6b",
+      "retried": 0,
+      "status": "drift-NEW",
+      "note": "DRIFT-NEW: +6B vs 12-09 (14304->14310B); new item listed = 沪教委职[2026]28号 2027 suiqianziyu zhongzhi baoming tongzhi (edu.sh.gov.cn 2026-12-07); maxdate 20261202->20261207; n2027 2->4; 2027-cycle 2nd document",
+      "maxdate_20": "20261207",
+      "n2027": "4"
+    },
+    {
+      "page": "03100",
+      "url": "https://www.shmeea.edu.cn/page/03100/",
+      "http_code": "200",
+      "bytes": 10038,
+      "prev_bytes": 9947,
+      "prev_sha256": "ce80cb76a91f3aaa",
+      "sha256": "19d217019031de04916ce8be1768351f298c95680ecc164900711312e95fb236",
+      "retried": 0,
+      "status": "drift-NEW",
+      "note": "DRIFT-NEW: +91B vs 12-09 (9947->10038B); same new item on zhongzhengce listing; maxdate 20261202->20261207; n2027 2->4",
+      "maxdate_20": "20261207",
+      "n2027": "4"
+    },
+    {
+      "page": "03200",
+      "url": "https://www.shmeea.edu.cn/page/03200/",
+      "http_code": "200",
+      "bytes": 9893,
+      "prev_bytes": 9893,
+      "prev_sha256": "d76b969b06283a47",
+      "sha256": "d76b969b06283a4726e06932c600e41e6b9930e2abbd972d6aed196bd6ae74aa",
+      "retried": 0,
+      "status": "identical",
+      "note": "byte+sha(strip) identical to 2026-12-09; carry",
+      "maxdate_20": "20260707",
+      "n2027": 0
+    },
+    {
+      "page": "03300",
+      "url": "https://www.shmeea.edu.cn/page/03300/",
+      "http_code": "200",
+      "bytes": 8667,
+      "prev_bytes": 8667,
+      "prev_sha256": "821fa2cdf3a1145e",
+      "sha256": "821fa2cdf3a1145e9baa6a5aa4a49232b8669066d1808c8ff299e8ad337cdaa9",
+      "retried": 0,
+      "status": "identical",
+      "note": "byte+sha(strip) identical to 2026-12-09; carry",
+      "maxdate_20": "20260512",
+      "n2027": 0
+    },
+    {
+      "page": "03400",
+      "url": "https://www.shmeea.edu.cn/page/03400/",
+      "http_code": "200",
+      "bytes": 8560,
+      "prev_bytes": 8560,
+      "prev_sha256": "46177eab256b5ffa",
+      "sha256": "46177eab256b5ffaf7d115ae98e8d6f3ff12e2db66f1d2c7d5c319792fd59c0c",
+      "retried": 0,
+      "status": "identical",
+      "note": "byte+sha(strip) identical to 2026-12-09; carry",
+      "maxdate_20": "20260621",
+      "n2027": 0
+    },
+    {
+      "page": "03500",
+      "url": "https://www.shmeea.edu.cn/page/03500/",
+      "http_code": "200",
+      "bytes": 8658,
+      "prev_bytes": 8658,
+      "prev_sha256": "534bde759eaa0af1",
+      "sha256": "534bde759eaa0af161a42d2dda6ea6e380df725e9a5b06ebbe9cef483a2e3d68",
+      "retried": 0,
+      "status": "identical",
+      "note": "byte+sha(strip) identical to 2026-12-09; carry",
+      "maxdate_20": "20260710",
+      "n2027": 0
+    },
+    {
+      "page": "03600",
+      "url": "https://www.shmeea.edu.cn/page/03600/",
+      "http_code": "200",
+      "bytes": 8809,
+      "prev_bytes": 8809,
+      "prev_sha256": "e6532b5cc4a26c36",
+      "sha256": "e6532b5cc4a26c3683bb618575ddc70c937112fc8c4f76730d38cb129c446e56",
+      "retried": 0,
+      "status": "identical",
+      "note": "byte+sha(strip) identical to 2026-12-09; carry",
+      "maxdate_20": "20260723",
+      "n2027": 0
+    }
+  ],
+  "index_translations": [],
+  "new_items": [
+    {
+      "title": "转载：上海市教育委员会关于做好2027年上海市全日制普通中等职业学校自主招收上海市初中应届毕业生中来沪人员随迁子女报名工作的通知",
+      "doc_no": "沪教委职〔2026〕28号",
+      "pub_date": "2026-12-07",
+      "src_url": "https://edu.sh.gov.cn/xxgk2_zdgz_rxgkyzs_03/20261207/3d1a908fa8794efaa263ebfd191c30a7.html",
+      "first_seen_on_shmeea": "2026-12-10 run (listed between 12-09 08:10 and 12-10 08:05 fetches)",
+      "key_dates": "核对报名材料 2026-12-14 — 2027-02-22（寒假除外）",
+      "note": "第二个2027周期文件（第一个=12-02 高中阶段招生报名通知）；教育委原文转载，非配额数据，无ETL"
+    }
+  ],
+  "new_data": true,
+  "notes": "NEW: 03000+03100 list 沪教委职[2026]28号 (2027 suiqianziyu zhongzhi zizhu zhaosheng baoming, pub 2026-12-07) — 2nd 2027-cycle doc after 12-02 baoming tongzhi; maxdate 20261202->20261207 on both pages; 03200-03600 byte+sha identical; not quota data, no ETL"
+}

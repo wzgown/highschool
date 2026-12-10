@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="renderer" content="webkit" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>黄浦区教育考试中心</title>
+  <link rel="stylesheet" href="/conmon/reset.css">
+  <link rel="stylesheet" href="/conmon/base.css">
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/wcm.files/js/jqueryN.js"></script>
+  <script src="/js/jquery.SuperSlide.2.1.3.js"></script>
+  <style>
+    .news-icon::before {
+      content: "";
+      background-image: url(/images/new.png);
+      width: 23px;
+      height: 9px;
+    }
+  </style>
+</head>
+
+<body>
+  <!--临时公告-->
+  <style>
+    .lsgg {
+      position: absolute;
+      width: 474px;
+      height: 300px;
+      background: white;
+      top: 20%;
+      left: 50%;
+      margin-left: -250px;
+      z-index: 999;
+      padding: 30px;
+      line-height: 63px;
+      font-size: 27px;
+    }
+
+    .lsgg_close {
+      position: absolute;
+      top: 0;
+      right: 17px;
+    }
+  </style>
+  <script>
+    $(function () {
+      $(".lsgg_close").click(function () {
+        $(".lsgg").hide();
+
+      })
+
+    })
+  </script>
+
+  <!--临时公告-->
+
+
+  <!-- <style>
+    .rxsy_float {
+
+      position: fixed;
+      top: 38%;
+      left: 5px;
+      animation: rxsytx 4s ease-out;
+      z-index: 100;
+    }
+
+    @keyframes rxsytx {
+      0% {
+        transform: scale(1.2) translate(-100px, -200px)
+      }
+
+      50% {
+        transform: scale(1.0)translate(-10px, 20px)
+      }
+
+      100% {
+        transform: scale(1.0)translate(0px, 0px)
+      }
+    }
+
+    .close {
+      position: absolute;
+      right: 0;
+      width: 11px;
+      height: 11px;
+      cursor: pointer;
+      z-index: 200;
+    }
+  </style>
+  <div class="rxsy_float" id="rxsy_float" style="display:block">
+    <div class="close" onclick="javascript:document.getElementById('rxsy_float').style.display='none';">
+      <img src="/wcm.files/images/201804241015016.gif" width="11" height="11"></div>
+    <a href="http://wszx.hpe.cn/" target="_blank">
+      <img src="http://zhaoban.hpe.cn/wcm.files/upload/CMSkszx/202101/20210114150334397.jpg" width="200">
+    </a>
+  </div>  -->
+
+
+  
+
+  <div class="fc_wrap">
+    <style>
+      .rxsy_float {
+        display: block;
+        position: fixed;
+        /* top: 150px; */
+        top: 50%;
+        transform: translateY(-50%);
+        left: 5px;
+        animation: rxsytx 4s ease-out;
+        z-index: 100;
+        text-align: center;
+        width: 190px;
+        line-height: 1.3;
+        text-align: left;
+        text-align: justify;
+      }
+
+      #rxsy_float2 {
+        left: auto;
+        right: 5px;
+      }
+
+      .close {
+        position: absolute;
+        right: 0;
+        width: 11px;
+        height: 11px;
+        cursor: pointer;
+        z-index: 200;
+      }
+    </style>
+
+    <div class="rxsy_float" id="rxsy_float2">
+      <div class="close" onclick="javascript:document.getElementById('rxsy_float2').style.display='none';">
+        <img src="/wcm.files/images/201804241015016.gif" width="11" height="11">
+      </div>
+      <a href="https://wszx.hpe.cn/zxxrxdj/"
+        target="_blank" style="
+      background: #8f0100;
+      color: #fff;
+      /* width: 70px; */
+      display: block;
+      font-size: 20px;
+      /* padding: 20px 20px; */
+  ">
+      
+      <img style="width: 100%;" src="/wcm.files/upload/CMSkszx/202604/2026041514583397616.png" />
+       <!--  黄浦区小学入学信息登记平台入口 -->
+      </a>
+    </div>
+  </div>
+  <div id="home" class="g-doc">
+    <!-- ---- 通用&gt;&gt;--【头部】 -- 标签开始 ---- -->
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="SiteName" content='教育考试中心'>
+<!-- -->
+<meta name="SiteDomain" content='zhaoban.hpe.cn'>
+<meta name="SiteIDCode" content="3101010026">
+<meta name="ColumnName" content="首页">
+<meta name="ColumnDescription" content="上海市">
+<meta name="ColumnKeywords" content="上海市">
+<meta name="ColumnType" content="首页">
+<meta name="keywords" content="上海，黄浦，网站集群">
+<meta name="description" content="上海，黄浦，网站集群">
+<!-- 头部开始 -->
+<div class="g-hd">
+  <script language="Javascript" type="text/javascript">
+    window.onload = function () {
+      var timeContainer = document.getElementById('showtime');
+      setInterval(function () {
+        timeContainer.innerHTML = ShowTime();
+      }, 100);
+    }
+
+    function ShowTime() {
+      var myDate = new Date();
+      var month = myDate.getMonth() + 1;
+      var myweekday = myDate.getDay();
+      var myhour = myDate.getHours();
+      var myminute = myDate.getMinutes();
+      var mysecond = myDate.getSeconds();
+      if (myweekday == 0)
+        weekday = "   星期日 ";
+      else if (myweekday == 1)
+        weekday = "   星期一 ";
+      else if (myweekday == 2)
+        weekday = "   星期二 ";
+      else if (myweekday == 3)
+        weekday = "   星期三 ";
+      else if (myweekday == 4)
+        weekday = "   星期四 ";
+      else if (myweekday == 5)
+        weekday = "   星期五 ";
+      else if (myweekday == 6)
+        weekday = "   星期六 ";
+
+
+      return str = myDate.getFullYear() + '年' + month + '月' + myDate.getDate() + '日' + '&nbsp;' + weekday;
+    }
+
+    function getObject(objectId) {
+      if (document.getElementById && document.getElementById(objectId)) {
+        return document.getElementById(objectId);
+      } else if (document.all && document.all(objectId)) {
+        return document.all(objectId);
+      } else if (document.layers && document.layers[objectId]) {
+        return document.layers[objectId];
+      } else { return false; }
+    }
+  </script>
+  <div class="m-top1">
+    <img width="100%" src="/images/top.png" alt="" srcset=""  title="首页">
+  </div>
+  <!-- 导航 -->
+  <div class="m-nav">
+    <div class="navBar">
+      <ul class="nav clearfix" data-trout-region="nav">
+        <!-- 首页 -->
+        <li id="m1" class="m ">
+          <h3><a  href="/" title="首页">首 页</a></h3>
+        </li>
+        <li class="s">|</li>
+        <!-- 关于我们 -->
+        <li id="m2" class="m">
+          <h3><a  href="/info/iList.jsp?cat_id=20911" title="关于我们">关于我们</a></h3>
+          <ul class="sub" style=" margin-left: -82px;">
+            <li><a href="/info/iList.jsp?cat_id=20915" title="单位简介">单位简介</a></li>|
+            <li><a href="/info/iList.jsp?cat_id=20916" title="业务范围">业务范围</a></li>|
+            <li><a href="/info/iList.jsp?cat_id=20917" title="联系方式">联系方式</a></li>
+          </ul>
+        </li>
+        <li class="s">|</li>
+        <!-- 单位业务 -->
+        <li id="m3" class="m">
+          <h3><a  href="/info/iList.jsp?cat_id=20912" title="单位业务">单位业务</a></h3>
+          <ul class="sub">
+            <li><a href="/info/iList.jsp?cat_id=20918" title="综合工作">综合工作</a></li>|
+            <li><a href="/info/iList.jsp?cat_id=20919" title="小学招生">小学招生</a></li>|
+            <li><a href="/info/iList.jsp?cat_id=20920" title="初中招生">初中招生</a></li>|
+            <li><a href="/info/iList.jsp?cat_id=20921" title="中招信息">中招信息</a></li>|
+            <li><a href="/info/iList.jsp?cat_id=20922" title="中职招生">中职招生</a></li>|
+            <li><a href="/info/iList.jsp?cat_id=20923" title="高招信息">高招信息</a></li>|
+            <li><a href="/info/iList.jsp?cat_id=20924" title="学籍管理">学籍管理</a></li>|
+            <li><a href="/info/iList.jsp?cat_id=20925" title="学业考试">学业考试</a></li>|
+            <li><a href="/info/iList.jsp?cat_id=20926" title="其他">其他</a></li>
+          </ul>
+        </li>
+        <li class="
+            s">|
+        </li>
+        <li id="m4" class="m">
+          <h3><a  href="/info/iList.jsp?cat_id=20913" title="网上咨询">网上咨询</a></h3>
+        </li>
+        <li class="s">|</li>
+        <li id="m5" class="m">
+          <h3><a  href="/info/iList.jsp?cat_id=20914" title="投诉举报">投诉举报</a></h3>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <!-- 导航切换js代码 -->
+  <script type="text/javascript">
+    jQuery(".nav").slide({ type: "menu", titCell: ".m", targetCell: ".sub", grigger: "mousedown", delayTime: 0, defaultPlay: false, triggerTime: 0, returnDefault: false });  
+  </script>
+  <div class="m-top2">
+    <div id="showtime">
+    </div>
+    <div class="searchOut">
+      <form id="searchform" name="searchform" action="/search/searchResultGJ.jsp" method="get" data-trout-region="mutual">
+
+        <input type="text" id="q" value="" name="q" placeholder="请输入关键字"  class="search"  title="请输入要检索的内容">
+        <button><img src="/images/ss.jpg" border="0" onclick="Search()" style="cursor: pointer;" /></button>
+        <input type="hidden" value="299" name="t_id">　
+        <input type="hidden" value="title" name="scope" >
+      </form>
+
+    </div>
+  </div>
+</div>
+<!-- 头部结束 -->
+<!--<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?66c8fbae2c7a88c7c4cbf976f4cf4cb8";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>-->
+
+    <!-- ---- 通用&gt;&gt;--【头部】 -- 标签结束 ---- -->
+
+    <div class="g-bd">
+      <div class="layer">
+        <!-- 公告栏 -->
+        <div class="m-mk m-ggl">
+          <div class="hd">
+            <a class="more" href="/info/iList.jsp?cat_id=20927">更多&gt;&gt;</a>
+          </div>
+          <div class="m-ggl-bd" data-trout-region="list">
+            <ul>
+                            <li>
+                <a href="/sx/ggl/715859.htm" target="_blank"
+                  title="考试中心窗口11月27日（周五）暂停其他各类业务的咨询和办理的通知">考试中心窗口11月27日（周五）暂停其他各类业务的咨询和办理的通知</a>
+              </li>
+                            <li>
+                <a href="https://www.shmeea.edu.cn/page/02300/20261105/20649.html" target="_blank"
+                  title="转载：2027年上海市普通高校春季考试招生问答">转载：2027年上海市普通高校春季考试招生问答</a>
+              </li>
+                            <li>
+                <a href="https://www.shmeea.edu.cn/page/02300/20261105/20651.html" target="_blank"
+                  title="转载：上海市教育考试院关于印发《2027年上海市普通高校春季考试招生实施办法》的通知（沪教考院高招〔2026〕24号）">转载：上海市教育考试院关于印发《2027年上海市普通高校春季考试招生实施办法》的...</a>
+              </li>
+                          </ul>
+          </div>
+          <script>
+            jQuery(".m-ggl").slide({
+              mainCell: ".m-ggl-bd ul",
+              autoPlay: flase,
+              effect: "topMarquee",
+              vis: 1,
+              interTime: 100,
+              trigger: "click"
+            });
+          </script>
+        </div>
+        <div class="m-banner">
+          <style>
+            .m-banner {
+              width: 730px;
+              padding-bottom: 10px;
+            }
+
+            .ban-text-wrap {
+              position: relative;
+              width: 50%;
+              height: 100%;
+            }
+
+            .ban-txt {
+              color: #fff !important;
+              font-size: 13px;
+              line-height: 2;
+              height: 100%;
+              /* float: left; */
+              background: rgba(0, 0, 0, .7);
+              padding-right: 5px;
+              padding-left: 5px;
+              text-align: left;
+              box-sizing: border-box;
+              display: grid;
+              align-items: center;
+            }
+
+            .ban-l {
+              float: left;
+              width: 50%;
+              height: 100%;
+              background: url("/images/banner-l.png");
+              background-position: center;
+              background-size: cover;
+            }
+
+            .ban-r {
+              float: left;
+              width: 50%;
+              height: 100%;
+              background: url("/images/banner-r.png");
+              background-position: center;
+              background-size: cover;
+            }
+
+            /* .middle-box {
+                display: table;
+                height: 100%;
+              } */
+
+            /*重点：table-cell布局*/
+            /* .middle-inner {
+                display: table-cell;
+                vertical-align: middle;
+                text-align: center;
+                height: 100%;
+
+              } */
+          </style>
+          <!-- 20939 -->
+          <div class="ban-l">
+            <!-- 20939 -->
+            <div class="ban-text-wrap" style="width:51%;">
+                            <a class="ban-txt" href="https://wszx.hpe.cn/" target="_blank">
+                上海市黄浦区中小学生转学系统<br>
+              </a>
+                          </div>
+          </div>
+
+
+          <!-- 30712 -->
+          <div class="ban-r">
+            <div class="ban-text-wrap">
+                            <!--  <a class="ban-txt" href="https://hpzy.hpe.cn/" target="_blank" style="padding-left: 0px;object-fit: cover;">
+              <img src="http://zhaoban.hpe.cn/wcm.files/upload/CMSkszx/202203/20220301093707265001.png" width="" style="/* width: 183px; */object-fit: cover;height: 150px;">
+            </a>
+              -->
+              <a class="ban-txt" href="https://hpzy.hpe.cn/" target="_blank" style="padding: 5
+              px;object-fit: cover;padding: 5px;background: #8F0100;">
+                2026年黄浦区高中阶段招生录取去向查询：时间：7月23日10：00--8月13日16：00（征求志愿时间：7月23日10：00--7月24日12：00）
+              </a>
+                          </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="layer">
+        <!-- 公示栏 -->
+        <div class="m-mk m-gsl">
+          <div class="hd">
+            <a class="more" href="/info/iList.jsp?cat_id=20928">更多&gt;&gt;</a>
+          </div>
+          <div class="bd" data-trout-region="list">
+            <ul>
+                            <li>
+                <a href="/sx/gql/710617.htm" target="_blank"
+                  title="2026年上海市高中学校“1至15志愿”统一招生 录取最低分数线（黄浦区）">2026年上海市高中学校“1至15志愿...</a>
+                <span>07-23</span>
+              </li>
+                            <li>
+                <a href="/sx/gql/708175.htm" target="_blank"
+                  title="2026年上海市普通高等学校秋季考试招生符合政策性加分考生名单">2026年上海市普通高等学校秋季考试...</a>
+                <span>05-22</span>
+              </li>
+                            <li>
+                <a href="/sx/gql/707304.htm" target="_blank"
+                  title="2026年黄浦区初中毕业升学体育考试申请免考学生名单汇总表(第二批公示)">2026年黄浦区初中毕业升学体育考试...</a>
+                <span>05-07</span>
+              </li>
+                            <li>
+                <a href="/sx/gql/705943.htm" target="_blank"
+                  title="2026年黄浦区初中毕业升学体育考试申请免考学生名单汇总表(第一批公示)">2026年黄浦区初中毕业升学体育考试...</a>
+                <span>04-07</span>
+              </li>
+                            <li>
+                <a href="/sx/gql/701155.htm" target="_blank"
+                  title="2026年上海市普通高等学校春季考试招生符合政策性加分考生名单">2026年上海市普通高等学校春季考试...</a>
+                <span>12-17</span>
+              </li>
+                          </ul>
+          </div>
+        </div>
+        <!-- 高招信息 -->
+        <div class="m-mk m-gzxx">
+          <div class="hd">
+            <a class="more" href="/info/iList.jsp?cat_id=20923">更多&gt;&gt;</a>
+          </div>
+          <div class="bd" data-trout-region="list">
+            <ul>
+                            <li>
+                <a href="https://www.shmeea.edu.cn/page/02300/20260127/20050.html" target="_blank"
+                  title="转载：2026年上海市普通高校春季考试招生志愿填报将于1月30日9:00开始">转载：2026年上海市普通高校春季考...</a>
+                <span>01-29</span>
+                <span>01-29</span>
+              </li>
+                            <li>
+                <a href="https://www.shmeea.edu.cn/page/02300/20260127/20052.html" target="_blank"
+                  title="转载：2026年上海市普通高校春季考试招生志愿填报及录取问答">转载：2026年上海市普通高校春季考...</a>
+                <span>01-29</span>
+                <span>01-29</span>
+              </li>
+                            <li>
+                <a href="https://www.shmeea.edu.cn/page/02300/20260121/20030.html" target="_blank"
+                  title="转载：2026年上海市普通高校春招政策解读及志愿填报直播宣传和网上咨询活动将于1月下旬举行">转载：2026年上海市普通高校春招政...</a>
+                <span>01-24</span>
+                <span>01-24</span>
+              </li>
+                            <li>
+                <a href="https://edu.sh.gov.cn/xxgk2_zdgz_rxgkyzs_04/20260115/0a7286d8a7e2473097a1125ba34a82de.html" target="_blank"
+                  title="转载：上海市教育委员会关于印发《2026年上海市部分普通高校专科层次实行依法自主招生改革试点方案》的通知">转载：上海市教育委员会关于印发《...</a>
+                <span>01-20</span>
+                <span>01-20</span>
+              </li>
+                            <li>
+                <a href="https://www.shmeea.edu.cn/page/02500/20260105/19985.html" target="_blank"
+                  title="转载：上海市教育考试院关于印发《上海市2026年普通高校体育类专业考试招生实施办法》的通知（沪教考院高招〔2025〕40号）">转载：上海市教育考试院关于印发《...</a>
+                <span>01-20</span>
+                <span>01-20</span>
+              </li>
+                          </ul>
+          </div>
+        </div>
+        <!-- 初中招生 -->
+        <div class="m-mk m-czzs">
+          <div class="hd">
+            <a class="more" href="/info/iList.jsp?cat_id=20920">更多&gt;&gt;</a>
+          </div>
+          <div class="bd" data-trout-region="list">
+            <ul>
+                            <li>
+                <a href="https://www.shhuangpu.gov.cn/zw/009002/009002004/009002004002/009002004002003/20260407/deabd078-e634-4823-8c90-8331040977a3.html" target="_blank"
+                  title="转载：2026年黄浦区初中阶段学校招生入学工作政策问答">转载：2026年黄浦区初中阶段学校招...</a>
+                <span>04-07</span>
+                <span>04-07</span>
+              </li>
+                            <li>
+                <a href="https://www.shhuangpu.gov.cn/zw/009002/009002004/009002004004/009002004004003/009002004004003002/20260407/692aabe6-f260-42a2-b79a-12b99ee20c1c.html" target="_blank"
+                  title="转载：2026年黄浦区民办初中招生计划">转载：2026年黄浦区民办初中招生计...</a>
+                <span>04-07</span>
+                <span>04-07</span>
+              </li>
+                            <li>
+                <a href="https://www.shhuangpu.gov.cn/zw/009002/009002004/009002004004/009002004004003/009002004004003002/20260407/8de52d4e-b6e6-44fc-8390-86d4ef75d5f9.html" target="_blank"
+                  title="转载：2026年外省市小学五年级学生回黄浦区就读六年级登记办法">转载：2026年外省市小学五年级学生...</a>
+                <span>04-07</span>
+                <span>04-07</span>
+              </li>
+                            <li>
+                <a href="https://www.shhuangpu.gov.cn/zw/009002/009002004/009002004004/009002004004003/009002004004003002/20260407/6ec53cc1-ea2a-4593-a76e-21f92a0e6c59.html" target="_blank"
+                  title="转载：2026年非本区小学五年级在籍学生回黄浦区就读初中预备班对口入学方案">转载：2026年非本区小学五年级在籍...</a>
+                <span>04-07</span>
+                <span>04-07</span>
+              </li>
+                            <li>
+                <a href="https://www.shhuangpu.gov.cn/zw/009002/009002004/009002004004/009002004004003/009002004004003002/20260407/80ac49d5-101b-42b8-b288-af56ae95d4c6.html" target="_blank"
+                  title="转载：2026年黄浦区初中预备班对口入学方案">转载：2026年黄浦区初中预备班对口...</a>
+                <span>04-07</span>
+                <span>04-07</span>
+              </li>
+                          </ul>
+          </div>
+        </div>
+      </div>
+      <div class="layer">
+        <!-- 学业考试 -->
+        <div class="m-mk m-xyks">
+          <div class="hd">
+            <a class="more" href="/info/iList.jsp?cat_id=20925">更多&gt;&gt;</a>
+          </div>
+          <div class="bd" data-trout-region="list">
+            <ul>
+                            <li>
+                <a href="https://edu.sh.gov.cn/xxgk2_zdgz_jcjy_02/20251031/3a523fcf871d42a79e8e0d49344baf74.html" target="_blank"
+                  title="转载：上海市教育委员会关于转发《上海市教育考试院关于2026年上海市普通高中学业水平考试的实施细则》的通知">转载：上海市教育委员会关于转发《...</a>
+                <span>11-21</span>
+                <span>11-21</span>
+              </li>
+                            <li>
+                <a href="https://www.shmeea.edu.cn/page/02100/20251105/19831.html" target="_blank"
+                  title="转载：上海市教育考试院关于做好2026年1月上海市普通高中学业水平合格性考试报名工作的通知（沪教考院中招〔2025〕17号）">转载：上海市教育考试院关于做好2...</a>
+                <span>11-21</span>
+                <span>11-21</span>
+              </li>
+                            <li>
+                <a href="/clyw/hyks/688380.htm" target="_blank"
+                  title="转载：上海市教育考试院关于做好2025年上海市普通高中学业水平考试报名工作的通知">转载：上海市教育考试院关于做好2...</a>
+                <span>03-24</span>
+                <span>03-24</span>
+              </li>
+                            <li>
+                <a href="https://www.shmeea.edu.cn/page/02100/20240314/18281.html" target="_blank"
+                  title="转载：上海市教育考试院关于做好2024年上海市普通高中学业水平考试报名工作的通知（沪教考院中招〔2024〕3号）">转载：上海市教育考试院关于做好2...</a>
+                <span>03-18</span>
+                <span>03-18</span>
+              </li>
+                            <li>
+                <a href="https://www.shmeea.edu.cn/page/02100/20240130/18175.html" target="_blank"
+                  title="转载：2024年1月上海市普通高中学业水平合格性考试成绩将于2月1日公布的通知">转载：2024年1月上海市普通高中学...</a>
+                <span>01-30</span>
+                <span>01-30</span>
+              </li>
+                          </ul>
+          </div>
+        </div>
+        <!-- 中招信息 -->
+        <div class="m-mk m-zzxx">
+          <div class="hd">
+            <a class="more" href="/info/iList.jsp?cat_id=20921">更多&gt;&gt;</a>
+          </div>
+          <div class="bd" data-trout-region="list">
+            <ul>
+                            <li>
+                <a href="https://edu.sh.gov.cn/xxgk2_zdgz_rxgkyzs_03/20261202/62d43ac63d584d68ba04b8b0ec28dd0d.html" target="_blank"
+                  title="转载：上海市教育委员会关于做好2027年上海市高中阶段学校招生报名工作的通知">转载：上海市教育委员会关于做好2...</a>
+                <span>12-03</span>
+                <span>12-03</span>
+              </li>
+                            <li>
+                <a href="https://www.shmeea.edu.cn/page/08000/20260720/20472.html" target="_blank"
+                  title="转载：2026年上海市高中学校“名额分配到区”“名额分配到校”招生录取最低分数线">转载：2026年上海市高中学校“名额...</a>
+                <span>07-20</span>
+                <span>07-20</span>
+              </li>
+                            <li>
+                <a href="https://cdn.shmeea.edu.cn/resource/upload/www/20260717_hs7vj2/yu38wbr4.pdf" target="_blank"
+                  title="转载：2026 年上海市高中学校自主招生正式录取学生名单">转载：2026 年上海市高中学校自主...</a>
+                <span>07-20</span>
+                <span>07-20</span>
+              </li>
+                            <li>
+                <a href="https://www.shmeea.edu.cn/page/08000/20260719/20462.html" target="_blank"
+                  title="转载：2026年上海市中等职业学校自主招生中本贯通、五年一贯制和中高职贯通各专业最低录取分数线">转载：2026年上海市中等职业学校自...</a>
+                <span>07-20</span>
+                <span>07-20</span>
+              </li>
+                            <li>
+                <a href="https://www.shmeea.edu.cn/page/08000/20260719/20464.html" target="_blank"
+                  title="转载：2026年上海市中等职业学校自主招收随迁子女五年一贯制和中高职贯通各专业最低录取分数线">转载：2026年上海市中等职业学校自...</a>
+                <span>07-20</span>
+                <span>07-20</span>
+              </li>
+                          </ul>
+          </div>
+        </div>
+        <!-- 小学招生 -->
+        <div class="m-mk m-xxzs">
+          <div class="hd">
+            <a class="more" href="/info/iList.jsp?cat_id=20919">更多&gt;&gt;</a>
+          </div>
+          <div class="bd" data-trout-region="list">
+            <ul>
+                            <li>
+                <a href="https://www.shhuangpu.gov.cn/zw/009002/009002004/009002004002/009002004002003/20260407/2f4fd696-6307-47bf-aea4-1749daceedc3.html" target="_blank"
+                  title="转载：2026年黄浦区小学阶段学校招生入学政策问答">转载：2026年黄浦区小学阶段学校招.../a>
+                  <span>04-07</span>
+                  <span>04-07</span>
+              </li>
+                            <li>
+                <a href="https://www.shhuangpu.gov.cn/zw/009002/009002004/009002004004/009002004004003/009002004004003002/20260407/d776fb1f-db14-4557-86d7-64e681389935.html" target="_blank"
+                  title="转载：2026年黄浦区民办学校（小学）招生计划">转载：2026年黄浦区民办学校（小学.../a>
+                  <span>04-07</span>
+                  <span>04-07</span>
+              </li>
+                            <li>
+                <a href="https://www.shhuangpu.gov.cn/zw/009002/009002004/009002004004/009002004004003/009002004004003002/20260407/624d6198-4271-4872-97e0-a501590a54c0.html" target="_blank"
+                  title="转载：2026年黄浦区民办学校（小学）办学基本情况公示表">转载：2026年黄浦区民办学校（小学.../a>
+                  <span>04-07</span>
+                  <span>04-07</span>
+              </li>
+                            <li>
+                <a href="https://www.shhuangpu.gov.cn/zw/009002/009002004/009002004004/009002004004003/009002004004003002/20260407/284035f4-0d1f-441f-bcc9-217bdfa610df.html" target="_blank"
+                  title="转载：2026年黄浦区公办小学办学基本情况公示表（含对口范围）">转载：2026年黄浦区公办小学办学基.../a>
+                  <span>04-07</span>
+                  <span>04-07</span>
+              </li>
+                            <li>
+                <a href="https://www.shhuangpu.gov.cn/zw/009002/009002004/009002004004/009002004004003/009002004004003002/20260407/e1bfad3d-4e3e-4671-95b5-ac804eaae146.html" target="_blank"
+                  title="转载：2026年黄浦区小学入学信息登记平台幼升小信息登记方案">转载：2026年黄浦区小学入学信息登.../a>
+                  <span>04-07</span>
+                  <span>04-07</span>
+              </li>
+                          </ul>
+          </div>
+        </div>
+      </div>
+      <div class="layer">
+        <!-- 学籍管理 -->
+        <div class="m-xjgl">
+          <div class="hd">
+            <a class="more" href="/info/iList.jsp?cat_id=20924">更多&gt;&gt;</a>
+          </div>
+          <div class="bd" data-trout-region="list">
+            <ul>
+                            <li>
+                <a href="/clyw/hjgl/709831.htm" target="_blank"
+                  title="2026学年第一学期黄浦区义务教育阶段本区户籍学生转学细则（户籍黄浦－小学）">2026学年第一学期黄浦区义务教育阶...</a>
+                <span>06-23</span>
+                <span>06-23</span>
+              </li>
+                            <li>
+                <a href="/clyw/hjgl/709830.htm" target="_blank"
+                  title="2026学年第一学期黄浦区义务教育阶段学生申请转学登记细则（居住黄浦－小学）">2026学年第一学期黄浦区义务教育阶...</a>
+                <span>06-23</span>
+                <span>06-23</span>
+              </li>
+                            <li>
+                <a href="/clyw/hjgl/709829.htm" target="_blank"
+                  title="2026学年第一学期黄浦区义务教育阶段本区户籍学生转学细则（户籍黄浦－初中）">2026学年第一学期黄浦区义务教育阶...</a>
+                <span>06-23</span>
+                <span>06-23</span>
+              </li>
+                            <li>
+                <a href="/clyw/hjgl/709827.htm" target="_blank"
+                  title="2026学年第一学期黄浦区义务教育阶段学生申请转学登记细则（居住黄浦－初中）">2026学年第一学期黄浦区义务教育阶...</a>
+                <span>06-23</span>
+                <span>06-23</span>
+              </li>
+                            <li>
+                <a href="/clyw/hjgl/709826.htm" target="_blank"
+                  title="2026学年第一学期黄浦区高中阶段学生转学操作细则">2026学年第一学期黄浦区高中阶段学...</a>
+                <span>06-23</span>
+                <span>06-23</span>
+              </li>
+                          </ul>
+          </div>
+
+        </div>
+        <!-- 友情链接 -->
+        <div class="m-yqlj">
+          <div class="hd">
+            <!-- <a class="more" href="">更多&gt;&gt;</a> -->
+          </div>
+          <div class="bd">
+            <div class="left">
+              <div class="m-mk">
+                <a href="http://www.shmec.gov.cn/" target="_blank">
+                  <img src="/images/img1.jpg" width="361" height="51"></a>
+
+                <a href="http://www.shmeea.edu.cn/" target="_blank">
+                  <img src="/images/img2.jpg" width="361" height="51"></a>
+
+                <a href="http://www.shhuangpu.gov.cn/yqyw/010001/010001003/department.html" target="_blank">
+                  <img src="/images/img3.jpg" width="361" height="51"></a>
+              </div>
+            </div>
+            <div class="right f-fr" style="display:none;">
+              <a href="/images/hpe.jpg">
+                <img class="f-fl" width="90px" src="/images/img6.jpg" alt="">
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---- 通用&gt;&gt;--【尾部】 -- 标签开始 ---- -->
+    <div class="g-ft">
+  <div height="85" style="border-top: 3px #b10000 solid;position:relative;display: flex;justify-content: center;" class="foot">
+    <a href="http://bszs.conac.cn/sitename?method=show&amp;id=322A62A6062971A5E053012819ACBE27" target="_blank"  title="事业单位"><img id="imgConac" vspace="0" hspace="0" border="0" src="https://dcs.conac.cn/image/blue.png"  title="事业单位"></a>
+    <div>
+      <p title="版权所有：黄浦区教育考试中心">版权所有：黄浦区教育考试中心 技术支持 上海时光基业软件有限公司</p>
+      <p title="Copyright">Copyright@2007 沪ICP备15052465号 <img src="/images/beian.png"><a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010102004097"  title="沪公网安备">沪公网安备 31010102004097号</a></p>
+      <p title="地址：凤阳路上152号（接待窗口）">地址：金陵中路189号 联系电话：53078139</p>
+      <div style="position:absolute;right:10px;top:15px;">
+        <!-- <script type="text/javascript">document.write(unescape("%3Cspan id='_ideConac' %3E%3C/span%3E%3Cscript src='https://dcs.conac.cn/js/02/019/0000/60657366/CA020190000606573660005.js' type='text/javascript'%3E%3C/script%3E"));</script>-->
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="text/javascript" src="/wcm.files/js/wjdc.js"></script>
+<script>
+  // 等待DOM完全加载后再执行，避免获取不到图片元素
+  document.addEventListener('DOMContentLoaded', function () {
+    // 核心处理函数：直接移除加载失败的图片
+    function removeErrorImg (img) {
+      // 防止重复移除
+      if (img.dataset.errorRemoved) return;
+      img.dataset.errorRemoved = 'true';
+      img.remove(); // 从DOM中移除图片
+      console.log(`图片【${img.src}】加载失败（404），已移除`);
+    }
+
+    // 1. 处理页面已存在的图片（绑定error事件）
+    document.querySelectorAll(' img').forEach(img => {
+      // 如果图片已经加载失败（complete且naturalWidth为0），直接移除
+      if (img.complete && img.naturalWidth === 0) {
+        removeErrorImg(img);
+      } else {
+        // 绑定error事件，监听后续加载失败的情况
+        img.addEventListener('error', function () {
+          removeErrorImg(this);
+        });
+      }
+    });
+
+    // 2. 事件委托：监听动态添加的图片（兼容异步加载）
+    document.body.addEventListener('error', function (e) {
+      const target = e.target;
+      // 确认是img元素，且未被处理过
+      if (target.tagName.toLowerCase() === 'img' && !target.dataset.errorRemoved) {
+        removeErrorImg(target);
+      }
+    }, true); // 捕获阶段监听，优先触发
+  });
+</script>
+    <!-- ---- 通用&gt;&gt;--【尾部】 -- 标签结束 ---- -->
+  </div>
+
+  <script>
+    /***for (var i = 0; i < 3; i++) {
+        $("#home .m-gsl .bd li a").eq(i).append("<img style=\"margin-left:5px;\" src=\"/images/new.png\" >");
+        $("#home .m-gzxx .bd li a").eq(i).append("<img style=\"margin-left:5px;\" src=\"/images/new.png\" >");
+        $("#home .m-czzs .bd li a").eq(i).append("<img style=\"margin-left:5px;\" src=\"/images/new.png\" >");
+        $("#home .m-xyks .bd li a").eq(i).append("<img style=\"margin-left:5px;\" src=\"/images/new.png\" >");
+        $("#home .m-zzxx .bd li a").eq(i).append("<img style=\"margin-left:5px;\" src=\"/images/new.png\" >");
+        $("#home .m-xxzs .bd li a").eq(i).append("<img style=\"margin-left:5px;\" src=\"/images/new.png\" >");
+        $("#home .m-xjgl .bd li a").eq(i).append("<img style=\"margin-left:5px;\" src=\"/images/new.png\" >");
+      }***/
+  </script>
+
+ <style>
+  .xykfr_fc{z-index:999999;position:fixed;top:50%;transform: translateY(-50%);;right:0px;display:block;animation:rxsytx 2s ease-out;}
+    @keyframes rxsytx{
+  0%{ transform:scale(1.2) translate(100px,-20px)}
+  50%{ transform:scale(1.0)translate(40px,20px)}
+  100%{ transform:scale(1.0)translate(0px,0px)}
+}
+  </style>
+   
+ 
+ <!--<div class="xykfr_fc" style="font-size: 16px;top:30%;width: 244px;line-height: 2;background: white;padding: 22px;">
+     
+     2025年7月29日（星期二）19:00至7月30日（星期三）8:00因电力设施检修，届时本网站将暂停服务，由此带来的不便请见谅！
+
+  </div> -->                  
+</body>
+
+</html>

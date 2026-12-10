@@ -1,0 +1,681 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+
+<META HTTP-EQUIV="Pragma" CONTENT="no-cache"/>
+<META HTTP-EQUIV="Cache-Control" CONTENT="no-cache"/>
+<META HTTP-EQUIV="Expires" CONTENT="0"/>
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+<script type="text/javascript" src="/web-resources/scripts/webpath.js"></script>
+<script src="/web-resources/scripts/gw.js" type="text/javascript"></script>
+<script type="text/javascript" src="/web-resources/scripts/public.js"></script>
+<script type="text/javascript" src="/web-resources/scripts/xxgk.js"></script>
+
+<link href="/web-resources/styles/style.css" rel="stylesheet" type="text/css" media="all" />
+
+
+<!-- xtree -->
+<link href="/web-resources/tree/xtree.css" rel="stylesheet" type="text/css" media="all" />
+<script src="/web-resources/tree/xtree.js" type="text/javascript"></script>
+
+<!-- dtree -->
+<link href="/web-resources/dtree/dtree.css" rel="stylesheet" type="text/css" media="all" />
+<script src="/web-resources/dtree/dtree.js" type="text/javascript"></script>
+
+<link href="/web-resources/ext/ext-all.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="/web-resources/ext/ext-base.js"></script>
+<script type="text/javascript" src="/web-resources/ext/ext-all.js"></script>
+<script type="text/javascript" src="/web-resources/ext/ext-lang-zh_CN.js"></script>
+
+<!-- extremecomponents -->
+<link href="/web-resources/extremecomponents/extremecomponents.css" rel="stylesheet" type="text/css" media="all" />
+<script src="/web-resources/extremecomponents/extremecomponents.js" type="text/javascript"></script>
+
+
+<!-- ajax dwr -->
+<script type="text/javascript" src="/dwr/engine.js"></script>
+<script type="text/javascript" src="/dwr/util.js" /></script>
+<script type="text/javascript" src="/web-resources/scripts/DWRActionUtil.js"></script>
+<script type="text/javascript" src="/dwr/interface/DWRAction.js" /></script>
+<script type="text/javascript" src="/dwr/interface/disclosureManager.js" /></script>
+<script type="text/javascript" src="/dwr/interface/onlineQueryManager.js" /></script>
+<script type="text/javascript" src="/dwr/interface/infoFileManager.js" /></script>
+
+<script>
+var base="";
+</script>
+
+<html>
+	<head>
+	<title>长宁区教育招生考试中心</title>
+	<script type="text/javascript" src="/web-resources/scripts/jquery-1.11.2.min.js"></script>
+	<script type="text/javascript" src="/web-resources/scripts/notic.js"></script>
+	<script type="text/javascript" src="/web-resources/scripts/md5.js"></script>
+	<script type="text/javascript" src="/web-resources/scripts/pictrue_move.js"></script>
+	<link type="text/css" rel="stylesheet" href="/web-resources/styles/j-css.css" media="all" />
+<script type="text/javascript">
+	$(function(){
+		$('#marquee_1').kxbdSuperMarquee({
+			isMarquee:true,
+			isEqual:false,
+			scrollDelay:45,
+			controlBtn:{up:'#goUM',down:'#goDM'},
+			direction:'up'
+		});
+		
+		$('#marquee_2').kxbdSuperMarquee({
+			isMarquee:true,
+			isEqual:false,
+			scrollDelay:30,
+			controlBtn:{up:'#goUM',down:'#goDM'},
+			direction:'up'
+		});
+		
+		$('.tabtit li').click(function(){
+			$(this).addClass("tab_on").siblings().removeClass("tab_on");
+			$(".tabcontent > ul").eq($(".tabtit li").index(this)).show().siblings().hide();
+		});
+		$('.tabtit_1 li').click(function(){
+			$(this).addClass("tab_on_1").siblings().removeClass("tab_on_1");
+			$(".tabcontent_1 > div").eq($(".tabtit_1 li").index(this)).show().siblings().hide();
+		});
+	});
+
+	function check(){
+		reg=/^[^|"'?%<>@#%&$-+_]*$/;
+		reg1=/^[a-zA-Z0-9]{1,20}$/;
+		re= /select|update|delete|exec|count|'|"|=|;|>|<|%/i;  
+		if($.trim($("#username").val())==""){
+			alert('用户名不能为空！');
+			$("#username").focus();
+			return false;
+		}else if($.trim($("#password").val())==""){
+			alert('密码不能为空！');
+			$("#password").focus();
+			return false;
+		}else if(!reg.test($.trim($("#username").val()))){
+			alert("用户名请不要输入特殊字符！");
+			$("#username").val("");
+			$("#username").focus();
+			return false;
+		}else if(re.test($.trim($("#username").val()))){
+			alert("用户名请不要输入特殊字符或SQL关键字！！");
+			$("#username").val("");
+			$("#username").focus();
+			return false;
+		}else if(re.test($.trim($("#password").val()))){
+			alert("密码请不要输入特殊字符或SQL关键字（下划线除外）！！");
+			$("#password").val("");
+			$("#password").focus();
+			return false;
+		}else if(!reg1.test($.trim($("#username").val()))){
+			alert("用户名只能输入字母或数字,且字符长度不能大于20！");
+			$("#username").val("");
+			$("#username").focus();
+			return false;
+		}else if($.trim($("#username").val()).length>20){
+			alert("用户名长度不能超过20个字符，请重新输入！");
+			$("#username").val("");
+			$("#username").focus();
+			return false;
+		}else if($.trim($("#password").val()).length>20){
+			alert('密码长度不能超过20个字符,请重新输入！');
+			$("#password").val("");
+			$("#password").focus();
+			return false;
+		}
+		if($("#rand").val()!=$("#rands").val()){
+			alert("验证码不正确！");
+			infoFileManager.uploadRandCode("",
+				function(data){
+					uploadRandCode(data);
+					$("#rands").val(data);
+				}
+			);
+			return false;
+		}
+		$("#userpassword").val(hex_md5($.trim($("#password").val())));
+		$("#form1").submit();
+		return true;
+	}
+
+
+	function login(){
+		$("#login1").css("display","inline");
+		$("#login").css("display","inline");
+		uploadRandCodes();
+		$("#username").focus();
+	}
+	function  close(){
+		$("#login1").css("display","none");
+		$("#login").css("display","none");
+		$("#password").val("");
+		$("#username").val("");
+		$("#rand").val("");
+	}
+
+	function uploadRandCode(data){
+		var src="/info/uploadRandCode.action?rands="+data;
+		$("#randCode").attr("src",src);
+		$("#randCode").click=function(){
+			$("#randCode").src=$("#randCode").src;
+		};
+	}
+
+	function uploadRandCodes(){
+		infoFileManager.uploadRandCode("",
+			function(data){
+				uploadRandCode(data);
+				$("#rands").val(data);
+			}
+		);
+	}
+
+
+	 
+</script>
+</head>
+	<body>
+	
+		<div class="body" id="_body">
+			<div class="top_1"></div>
+			<div class="menu t_left">
+		  		<table width="100%" border="0" cellspacing="0" cellpadding="0">
+		    		<tr>
+		      			<td>
+		      				<a href="/info/gateMenu.action?menu.menuCode=01" target="_blank">信息公开指南</a>&nbsp;&nbsp;|&nbsp;&nbsp;
+		      				<a href="/info/gateMenu.action?menu.menuCode=02" target="_blank">信息公开目录</a>
+		      			</td>
+		      			<td class="t_cen">
+		      				<form id="sForm" name="sForm" action="/info/searchDisclosure.action;jsessionid=93D5BCE3211F50E96325EBE9A5F79CB6" method="post">
+		      					<input type="hidden" name="method" value="01" id="sForm_method"/>
+		      					<input type="hidden" name="queryParam" value="" id="queryParam"/>
+								<input type="hidden" name="randSesion"  value = "273640d5fe8b4717a58d88c49344dbfa" />
+			      				<label>
+			        				<input type="text" class="input_1" id="queryValue"/>
+			        				<select name="queryField" id="queryField" onchange="selectField(this.value);">
+    <option value=""
+    >--请选择--</option>
+    <option value="f_title">按标题</option>
+    <option value="f_keyword">按关键字</option>
+    <option value="f_date_publishDate">按产生日期</option>
+    <option value="f_indexNum">按索取号</option>
+
+
+</select>
+
+
+			      					<input type="button" class="button_1" id="button" value="检 索" onclick="toQuery();"/>
+			      				</label>
+		      				</form>
+
+
+
+		      				
+		      			</td>
+		      			<td class="t_right">今天是 2026年12月10日&nbsp;&nbsp;2026学年&nbsp;&nbsp;第一学期</td>
+		    		</tr>
+		  		</table>
+			</div>
+			<ul class="topnav" style="height:29px; line-height:29px; color:#fff; background:url(/web-resources/images/x_topbg.jpg) repeat-x;clear:both; padding-left:25px;">
+			    <!--<li style="width:130px"><a href="/info/gateMenu.action?menu.menuCode=030102">幼儿园招生</a>|</li>-->
+			    <!--<li style="width:130px"><a href="/info/gateMenu.action?menu.menuCode=030103">小学招生</a>|</li>-->
+			    <li style="width:180px"><a href="/info/gateMenu.action?menu.menuCode=030104">初中招生</a>|</li>
+			    <li style="width:180px"><a href="/info/gateMenu.action?menu.menuCode=030105">高中招生</a>|</li>
+			    <li style="width:180px"><a href="/info/gateMenu.action?menu.menuCode=030106">中职招生</a>|</li>
+			    <li style="width:180px"><a href="/info/gateMenu.action?menu.menuCode=030107">高考学考</a></li>
+			</ul>
+			<div class="index_main">
+		  		<table width="100%" border="0" cellspacing="0" cellpadding="0">
+		    		<tr class="t_top">
+		      			<td>
+		      				 <div class="notic_rd"  >
+					            <h1>
+					            	<div class="more t_left fr"><a href="/info/latestDisclosure.action?method=07" >更多</a></div>
+					            </h1>
+					            <div id="marquee">
+					                <ul >
+					                	<marquee direction="up"  behavior="scroll" onmouseover="this.stop()"  onmouseout="this.start()"   vior="scroll" scrollamount="1.5">
+						                    
+	           							 </marquee>
+					                </ul>
+					            </div>
+					        </div>
+		      				<!-- --------------------------->
+		      				 <div class="notic_rd1" style="margin-top:30px">
+				            	<h1>
+					            	<div class="more t_left fr" id="xxgklm0" style="display:none"><a href="/info/gateMenu.action?menu.menuCode=030101" >更多</a></div>
+					            	<div class="more t_left fr" id="xxgklm1"><a href="/info/gateMenu.action?menu.menuCode=030201" >更多</a></div>
+					            	<div class="more t_left fr" id="xxgklm2" style="display:none"><a href="/info/gateMenu.action?menu.menuCode=030301" >更多</a></div>
+					            </h1>
+				               	<div class="xxgklm">
+		      					<div class="tabs">
+		      						
+		      							<a href="javascript:void(0);" id="lm1" onclick="selectMenu(this.id,'0');" ><div>单位业务</div></a>
+		      						
+		      							<a href="javascript:void(0);" id="lm2" onclick="selectMenu(this.id,'1');" class="selected_1"><div>单位概览</div></a>
+		      						
+		      							<a href="javascript:void(0);" id="lm3" onclick="selectMenu(this.id,'2');" ><div>其他</div></a>
+		      						
+	
+		      					</div>
+		      					<div class="con">
+		      						
+		      							<div id = "lm11"  style="display:none;">
+		      								
+		      									<a href="/info/gateMenu.action?menu.menuCode=030101">综合工作</a>		
+		      								
+		      									<a href="/info/gateMenu.action?menu.menuCode=030104">初中招生</a>		
+		      								
+		      									<a href="/info/gateMenu.action?menu.menuCode=030105">高中招生</a>		
+		      								
+		      									<a href="/info/gateMenu.action?menu.menuCode=030106">中职招生</a>		
+		      								
+		      									<a href="/info/gateMenu.action?menu.menuCode=030107">高考学考</a>		
+		      								
+		      								<div class="clear"></div>
+		      							</div>	      						
+		      						
+		      							<div id = "lm21" >
+		      								
+		      									<a href="/info/gateMenu.action?menu.menuCode=030201">单位简介</a>		
+		      								
+		      									<a href="/info/gateMenu.action?menu.menuCode=030202">内设机构</a>		
+		      								
+		      									<a href="/info/gateMenu.action?menu.menuCode=030203">联系方式</a>		
+		      								
+		      									<a href="/info/gateMenu.action?menu.menuCode=030204">其他</a>		
+		      								
+		      								<div class="clear"></div>
+		      							</div>	      						
+		      						
+		      							<div id = "lm31"  style="display:none;">
+		      								
+		      									<a href="/info/gateMenu.action?menu.menuCode=030301">其他公开事项</a>		
+		      								
+		      								<div class="clear"></div>
+		      							</div>	      						
+		      						
+		      					</div>
+		      				</div> 	
+				             </div>
+		      			</td>
+		      			<td>
+		      			 <div class="tab tabnew" style="height:240px;">
+		      			 		<div class="tabtit tabnew_tit">
+		      			 		<div class="more t_left fr" id="xxgk123"><a href="/info/gateMenu.action?menu.menuCode=030104&from=1" >更多</a></div>
+		      			 		<div class="more t_left fr" style="display:none" id="xxgk456"><a href="/info/latestDisclosure.action?method=08" >更多</a></div>
+					             <ul>
+					            	<li class="tab_on"><img src="/web-resources/images/tit_1.gif" alt="最新信息公开"  onclick="updateM('1')"/></li>
+					            	
+					            </ul>
+					        </div>
+					        <div class="tabcontent tablist">
+					        	<ul >
+						            <table width="100%" border="0" cellspacing="0" cellpadding="0">
+						            	  
+						            	  
+		        							<tr>
+			            						<td style="line-height:27px">
+			            							<a href="/info/gateMenu.action?menu.menuCode=030107&from=1" class="type">[高考学考]</a>
+			            							
+			            							
+			            								<a href="https://www.shmeea.edu.cn/page/02100/20261120/20696.html" class="detail_news">上海市普通高中学业水平合格性考试（2027年1月）报名问答</a>
+			            							
+			            							
+			            							<span class="org">[2026-11-20 00:00:00.0]</span>
+			            						</td>
+			          						</tr>
+		        						
+		        							<tr>
+			            						<td style="line-height:27px">
+			            							<a href="/info/gateMenu.action?menu.menuCode=030107&from=1" class="type">[高考学考]</a>
+			            							
+			            							
+			            								<a href="https://www.shmeea.edu.cn/page/02200/20261016/20620.html" class="detail_news">上海市教育考试院关于印发《2027年上海市普通高校考试招生报名实施办法》的通知（沪教考院高招〔2026〕21号）</a>
+			            							
+			            							
+			            							<span class="org">[2026-10-16 00:00:00.0]</span>
+			            						</td>
+			          						</tr>
+		        						
+		        							<tr>
+			            						<td style="line-height:27px">
+			            							<a href="/info/gateMenu.action?menu.menuCode=030107&from=1" class="type">[高考学考]</a>
+			            							
+			            							
+			            								<a href="https://www.shmeea.edu.cn/page/02200/20261016/20618.html" class="detail_news">2027年上海市普通高校考试招生报名问答</a>
+			            							
+			            							
+			            							<span class="org">[2026-10-16 00:00:00.0]</span>
+			            						</td>
+			          						</tr>
+		        						
+		        							<tr>
+			            						<td style="line-height:27px">
+			            							<a href="/info/gateMenu.action?menu.menuCode=030105&from=1" class="type">[高中招生]</a>
+			            							
+			            								<a href="javascript:view('2080102692068507649')" class="detail_news" >2026年上海市高中学校&ldquo;1至15志愿&rdquo;统一招生录取分数线（长宁区）</a>
+			            							
+			            							
+			            							
+			            							<span class="org">[2026-07-23 00:00:00.0]</span>
+			            						</td>
+			          						</tr>
+		        						
+		        							<tr>
+			            						<td style="line-height:27px">
+			            							<a href="/info/gateMenu.action?menu.menuCode=030105&from=1" class="type">[高中招生]</a>
+			            							
+			            								<a href="javascript:view('2080102936969162754')" class="detail_news" >2026年中考投档缺额情况表(长宁区）</a>
+			            							
+			            							
+			            							
+			            							<span class="org">[2026-07-23 00:00:00.0]</span>
+			            						</td>
+			          						</tr>
+		        						
+		        							<tr>
+			            						<td style="line-height:27px">
+			            							<a href="/info/gateMenu.action?menu.menuCode=030105&from=1" class="type">[高中招生]</a>
+			            							
+			            								<a href="javascript:view('2079087905087299585')" class="detail_news" >2026年上海市高中学校&ldquo;名额分配到校&rdquo;招生录取最低分数线（长宁区）</a>
+			            							
+			            							
+			            							
+			            							<span class="org">[2026-07-20 00:00:00.0]</span>
+			            						</td>
+			          						</tr>
+		        						
+						            </table>
+					            </ul>
+					            <ul class="tabhide">
+					            	<table width="100%" border="0" cellspacing="0" cellpadding="0">
+						            	  暂无信息
+						            	  
+						            </table>
+					            </ul>
+					        </div>
+					        </div>
+		      				<div class="service_ol">
+			        			<div class="more t_left fr">
+			        				<a href="/info/latestDisclosure.action?method=04">更多</a>
+			        			</div>
+			        			<div class="clear"></div>
+			        			<div class="con_2 t_left">
+			          				<table width="100%" border="0" cellspacing="0" cellpadding="0">
+			          					
+			            				
+		        							<tr>
+			            						<td>
+			            							<a href="/info/gateMenu.action?menu.menuCode=0402" class="type">[便民回答]</a>
+			            							
+			            								<a href="javascript:view('2125830717723865089')" class="detail_news" >参加2027年本市春季考试（以下简称&ldquo;春考&rdquo;）招生的院校有多少？</a>
+			            							
+			            							
+			            							
+			            							<span class="org">[2026-11-05 00:00:00.0]</span>
+			            						</td>
+			          						</tr>
+		        						
+		        							<tr>
+			            						<td>
+			            							<a href="/info/gateMenu.action?menu.menuCode=0402" class="type">[便民回答]</a>
+			            							
+			            								<a href="javascript:view('2125829164970344449')" class="detail_news" >本市户籍外省市学籍应届高中毕业考生的高中学业水平合格性考试成绩如何认定？</a>
+			            							
+			            							
+			            							
+			            							<span class="org">[2026-11-05 00:00:00.0]</span>
+			            						</td>
+			          						</tr>
+		        						
+		        							<tr>
+			            						<td>
+			            							<a href="/info/gateMenu.action?menu.menuCode=0402" class="type">[便民回答]</a>
+			            							
+			            								<a href="javascript:view('2026832885004816386')" class="detail_news" >统筹安排的原则是什么?</a>
+			            							
+			            							
+			            							
+			            							<span class="org">[2025-04-07 00:00:00.0]</span>
+			            						</td>
+			          						</tr>
+		        						
+		        							<tr>
+			            						<td>
+			            							<a href="/info/gateMenu.action?menu.menuCode=0402" class="type">[便民回答]</a>
+			            							
+			            								<a href="javascript:view('8ad080f775c0f1130176d039a12241fd')" class="detail_news" >哪些学生属于统筹安排范围？</a>
+			            							
+			            							
+			            							
+			            							<span class="org">[2025-04-07 00:00:00.0]</span>
+			            						</td>
+			          						</tr>
+		        						
+		        							<tr>
+			            						<td>
+			            							<a href="/info/gateMenu.action?menu.menuCode=0402" class="type">[便民回答]</a>
+			            							
+			            								<a href="javascript:view('8ad080f775c0f1130176d038a05341f9')" class="detail_news" >哪些学生可以参加电脑派位？</a>
+			            							
+			            							
+			            							
+			            							<span class="org">[2025-04-07 00:00:00.0]</span>
+			            						</td>
+			          						</tr>
+		        						
+			          				</table>
+			        			</div>
+			      			</div>
+			      			
+			      		</td>
+			    	</tr>
+			  	</table>
+			  	  <div class="x_pic">
+				         
+		      				<a href="/info/gateMenu.action?menu.menuCode=0401" ><img src="/web-resources/images/x_img_1.jpg" alt="办事指南" /></a>	
+		      			 
+		      				<a href="/info/gateMenu.action?menu.menuCode=0402" ><img src="/web-resources/images/x_img_2.jpg" alt="便民回答" /></a>	
+		      			 
+		      				<a href="/info/gateMenu.action?menu.menuCode=0403" ><img src="/web-resources/images/x_img_3.jpg" alt="表格下载" /></a>	
+		      			 
+		      				<a href="/info/applyMenu.action?menu.menuCode=0404" class="a_1"><img src="/web-resources/images/x_img_4.jpg" alt="信息公开申请" /></a>	
+		      			 
+		      				<a href="/info/queryMenu.action?menu.menuCode=0405" ><img src="/web-resources/images/x_img_5.jpg" alt="网上咨询" /></a>	
+		      			 
+		      				<a href="/info/gateMenu.action?menu.menuCode=0406" ><img src="/web-resources/images/x_img_6.jpg" alt="网上信访" /></a>	
+		      			 
+		      				<a href="/info/gateMenu.action?menu.menuCode=0407" ><img src="/web-resources/images/x_img_7.jpg" alt="监督投诉" /></a>	
+		      			 
+		      				<a href="/info/gateMenu.action?menu.menuCode=0408" ><img src="/web-resources/images/x_img_8.jpg" alt="网上办事" /></a>	
+		      			 
+		      				<a href="/info/gateMenu.action?menu.menuCode=0409" ><img src="/web-resources/images/x_img_9.jpg" alt="互动交流" /></a>	
+		      			 
+		      			
+		      			
+				   </div>
+			  <!--link start-->
+			<div class="link mr15">
+		    	<h1>政府信息公开栏目链接</h1>
+		        <div id="marquee_1">
+		            <ul>
+		            	
+				        
+						    <li><a href="#" onclick="javascript:openUrl('http://jcjyxxgk.chneic.sh.cn:81/cms/SchoolList.do?channelId=595');">长宁教育信息公开</a></li>
+						
+						    <li><a href="#" onclick="javascript:openUrl('http://edu.sh.gov.cn/xxgk2/index.html');">上海教育信息公开</a></li>
+						
+		            </ul>
+		        </div>
+		    </div>
+		    <div class="link mr15">
+		    	<h1>网 站 链 接</h1>
+		        <div id="marquee_2">
+		            <ul>
+		            	
+				        
+							<li><a href="#" onclick="javascript:openUrl('http://www.shmeea.edu.cn/page/index.html');">上海招考热线</a></li>
+						
+							<li><a href="#" onclick="javascript:openUrl('http://www.shcn.gov.cn/cnjy');">长宁教育网</a></li>
+						
+							<li><a href="#" onclick="javascript:openUrl('http://edu.sh.gov.cn/');">上海教育</a></li>
+						
+		            </ul>
+		        </div>
+		    </div>
+		     <div class="link_wz">
+	    	<h1>外区招办网</h1>
+	        <div id="marquee_3">
+	            <ul>
+	                
+				        
+							<div style="border-bottom:1px solid #D0D5DF;margin-left:6px;line-height:17px;width:53px;float:left;text-align:center;white-space: nowrap;-o-text-overflow: ellipsis;text-overflow: ellipsis;display:block;overflow: hidden;" title="黄浦"><a href="#" onclick="javascript:openUrl('http://zhaoban.hpe.cn');" >黄浦</a></div>
+						
+							<div style="border-bottom:1px solid #D0D5DF;margin-left:6px;line-height:17px;width:53px;float:left;text-align:center;white-space: nowrap;-o-text-overflow: ellipsis;text-overflow: ellipsis;display:block;overflow: hidden;" title="嘉定"><a href="#" onclick="javascript:openUrl('http://www.jiading.gov.cn/jiaoyu');" >嘉定</a></div>
+						
+							<div style="border-bottom:1px solid #D0D5DF;margin-left:6px;line-height:17px;width:53px;float:left;text-align:center;white-space: nowrap;-o-text-overflow: ellipsis;text-overflow: ellipsis;display:block;overflow: hidden;" title="普陀"><a href="#" onclick="javascript:openUrl('http://www.kszx.pte.sh.cn');" >普陀</a></div>
+						
+							<div style="border-bottom:1px solid #D0D5DF;margin-left:6px;line-height:17px;width:53px;float:left;text-align:center;white-space: nowrap;-o-text-overflow: ellipsis;text-overflow: ellipsis;display:block;overflow: hidden;" title="静安"><a href="#" onclick="javascript:openUrl('http://www.jingan.gov.cn/xwzx/002016/002016026/index.html');" >静安</a></div>
+						
+							<div style="border-bottom:1px solid #D0D5DF;margin-left:6px;line-height:17px;width:53px;float:left;text-align:center;white-space: nowrap;-o-text-overflow: ellipsis;text-overflow: ellipsis;display:block;overflow: hidden;" title="虹口"><a href="#" onclick="javascript:openUrl('kszx.hongkouedu.com');" >虹口</a></div>
+						
+							<div style="border-bottom:1px solid #D0D5DF;margin-left:6px;line-height:17px;width:53px;float:left;text-align:center;white-space: nowrap;-o-text-overflow: ellipsis;text-overflow: ellipsis;display:block;overflow: hidden;" title="奉贤"><a href="#" onclick="javascript:openUrl('zsks.shfxjy.cn/');" >奉贤</a></div>
+						
+							<div style="border-bottom:1px solid #D0D5DF;margin-left:6px;line-height:17px;width:53px;float:left;text-align:center;white-space: nowrap;-o-text-overflow: ellipsis;text-overflow: ellipsis;display:block;overflow: hidden;" title="崇明"><a href="#" onclick="javascript:openUrl('');" >崇明</a></div>
+						
+							<div style="border-bottom:1px solid #D0D5DF;margin-left:6px;line-height:17px;width:53px;float:left;text-align:center;white-space: nowrap;-o-text-overflow: ellipsis;text-overflow: ellipsis;display:block;overflow: hidden;" title="松江"><a href="#" onclick="javascript:openUrl('http://www.zsb.sjedu.cn');" >松江</a></div>
+						
+							<div style="border-bottom:1px solid #D0D5DF;margin-left:6px;line-height:17px;width:53px;float:left;text-align:center;white-space: nowrap;-o-text-overflow: ellipsis;text-overflow: ellipsis;display:block;overflow: hidden;" title="徐汇"><a href="#" onclick="javascript:openUrl('http://www.xuhui.gov.cn/egov/');" >徐汇</a></div>
+						
+							<div style="border-bottom:1px solid #D0D5DF;margin-left:6px;line-height:17px;width:53px;float:left;text-align:center;white-space: nowrap;-o-text-overflow: ellipsis;text-overflow: ellipsis;display:block;overflow: hidden;" title="金山"><a href="#" onclick="javascript:openUrl('www.jsedu.sh.cn/zsks/');" >金山</a></div>
+						
+	            </ul>
+	        </div>
+   		</div>
+		<!--link end-->
+</div>
+<div class="copyright t_cen">
+	<table width="100%" border="0" cellspacing="0" cellpadding="0">
+		<tr>
+			<td>版权所有：上海市长宁区教育局   &nbsp;&nbsp;长宁区教育招生考试中心&nbsp;&nbsp;&nbsp;</td>
+
+		</tr>
+		<tr>
+			<td>
+				地址：茅台路472号   中招中考咨询电话：62787558 &nbsp;&nbsp;&nbsp;</td>
+		</tr>
+
+
+	</table>
+
+
+</div>
+<div align="center" >
+	<table>
+		<tr><td>
+			<script type="text/javascript">document.write(unescape("%3Cspan id='_ideConac' style='' %3E%3C/span%3E%3Cscript src='http://dcs.conac.cn/js/02/022/0000/60539437/CA020220000605394370002.js' type='text/javascript'%3E%3C/script%3E"));</script>
+		</td>
+
+			<td >
+				<img style="margin-left: 10px;" src="/web-resources/images/untitled.jpg">
+				<div style=""><a href="http://www.miibeian.gov.cn/" target="_blank">沪ICP备06032912号-1</a></div>
+			</td>
+			<td>
+				<img src="/web-resources/images/gongan.png"/>
+				<div style=""><a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010502000485" target="_blank">沪公网安备31010502000485号</a></div>
+			</td>
+	</table>
+</div>
+
+	<map name="Map" id="Map">
+		<area shape="rect" coords="334,1,380,17" href="/info/gateMenu.action?menu.menuCode=030301" alt="更多" />
+	</map>
+		<script language="javascript">
+			function click() {window.event.returnValue=false;}				
+				document.oncontextmenu=click;
+			
+			function selectField(field){
+				$("#queryValue").name = field;
+			}
+		
+			function subCheck(){
+				reg=/^[^|"'?%<>@#%&$]*$/;
+				var qField = $("#queryField").val();
+				var qValue = $("#queryValue").val();
+				$("#queryParam").val(qValue); 
+				if(qField==''||qField==null){
+					alert('请选择信息检索分类!');
+					$("#queryField").focus();
+					return false;
+				}
+				if(!reg.test($("#queryParam").val())){
+					alert("请不要输入特殊字符，请重新输入");
+					$("#queryValue").val("");
+					$("#queryValue").focus();
+					return false; 
+				}
+				if($("#queryParam").val()==''||$("#queryParam").val()==null){
+					alert('请输入要查询的内容');
+					return false;
+				}else{
+					if(qField=='f_date_publishDate'){
+						if(!checkFormatDateRange(qValue)){
+							alert('请以yyyy/MM/dd-yyyy/MM/dd的格式输入正确的日期查询范围！');
+							return false;							
+						}
+					}
+				}
+				if(qValue.length>40){
+					alert('请将查询内容控制在40个字符');
+					$("#queryValue").focus();
+					return false;
+				}
+				return true;
+			}
+		
+			function toQuery(){
+				if(subCheck()){
+					$("#sForm").submit();
+				}
+			}			
+			function openUrl(url){
+				var i=url.indexOf("http://");
+				if(i==0){
+					window.open(url);
+				}else{
+					window.open("http://"+url);
+				}
+			}
+
+			function view(id){
+				window.open('/info/viewDisclosure.action?disclosure.id='+id,'','height=700px,width=1000px, top=100px, left=100px,toolbar=no,menubar=yes,scrollbars=yes,resizable=yes,location=no,status=yes,depended=yes,directories=yes');
+			}
+
+			var listNum='0';
+			for(var i=1; i<=listNum;i++){
+				 var ad=new AdMove("gg_"+i,true);
+				 ad.Run();
+			}
+			
+		</script>
+	</body>
+</html>
