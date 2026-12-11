@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-11",
+ "scrape_time": "2026-12-11T08:05:00",
+ "method": "curl",
+ "run_number": 92,
+ "total_districts": 16,
+ "success_count": 10,
+ "failed_count": 6,
+ "partial_count": 0,
+ "districts": [
+  {
+   "name": "闵行",
+   "status": "identical",
+   "url": "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/xxgk_jyj_ywxx_8/List/list_0.htm",
+   "http_code": "200",
+   "bytes": 33340,
+   "items": [],
+   "note": "byte+sha(strip) identical to 2026-12-10; carry",
+   "sha256": "a1614a2be3d427d64686b7c873ae2fc4f9882b8c809e9b3ce163bb60e4e09604",
+   "maxdate_20": "20261202",
+   "n2027": "2"
+  },
+  {
+   "name": "浦东",
+   "status": "failed",
+   "url": "https://www.pudong.gov.cn/jyj/",
+   "http_code": "412",
+   "bytes": 3078,
+   "items": [],
+   "note": "failed 412/3078B x3 attempts (P/D/P fallback); chronic episode day38 (continuing from 12-10)"
+  },
+  {
+   "name": "徐汇",
+   "status": "identical",
+   "url": "https://www.xuhui.gov.cn/zsks/egov/front2018/cat/216",
+   "http_code": "200",
+   "bytes": 11869,
+   "items": [],
+   "note": "byte+sha(strip) identical to 2026-12-10; carry",
+   "sha256": "2220c77155dfaf2ed8727cbc214e420c6ea1a179e5b6eee3dbd40b9bff2de80a",
+   "maxdate_20": "20250313",
+   "n2027": "0"
+  },
+  {
+   "name": "黄浦",
+   "status": "drift-verified",
+   "url": "https://zhaoban.hpe.cn",
+   "http_code": "200",
+   "bytes": 36580,
+   "items": [],
+   "note": "DRIFT +140B (36440->36580B), byte-stable x2; n2027 5->6, maxdate 20261202->20261207; the one new listing = reprint of known city doc 沪教委职[2026]28号 (pub 12-07, on city 03000/03100 since 12-10) - DISTRIBUTION EVENT not content event (12-08 闵行 precedent); other 2027 ctx = known 基[2026]35号 reprint + gaokao-track 春考 items; kw items = known July banner; not new data",
+   "sha256": "2239f112c6ee29a00ca2d87fe354e155b24676cff1559ea5a7d9e54705080ad4",
+   "maxdate_20": "20261207",
+   "n2027": 6
+  },
+  {
+   "name": "静安",
+   "status": "failed",
+   "url": "https://www.ja.edu.sh.cn/",
+   "http_code": "000",
+   "bytes": 0,
+   "items": [],
+   "note": "failed 000/0B x3 attempts (P/D/P fallback); chronic episode day24 (continuing from 12-10)"
+  },
+  {
+   "name": "杨浦",
+   "status": "failed",
+   "url": "https://www.shyp.gov.cn/shypq/jyj/",
+   "http_code": "404",
+   "bytes": 1107,
+   "items": [],
+   "note": "failed 404/1107B x3 attempts (P/D/P fallback); chronic episode day32 (continuing from 12-10)"
+  },
+  {
+   "name": "宝山",
+   "status": "identical",
+   "url": "https://www.bsedu.org.cn/baoshan/zkxx/index.jhtml",
+   "http_code": "200",
+   "bytes": 14854,
+   "items": [],
+   "note": "byte+sha(strip) identical to 2026-12-10; carry",
+   "sha256": "cf69f12ab72f61cb7d1e4e97ea515968373666b125692d3a5123947c75133a50",
+   "maxdate_20": "",
+   "n2027": "0"
+  },
+  {
+   "name": "嘉定",
+   "status": "drift-verified",
+   "url": "https://www.jiading.gov.cn/jiaoyu/",
+   "http_code": "200",
+   "bytes": 55633,
+   "items": [],
+   "note": "DRIFT +402B (55231->55633B); n2027=16 unchanged; all 2027 ctx = known benign 12-06 buckets (2027-2028 digital-procurement tenders x4 pub 11-27 + URL artifacts); NOTE: host flapped again - refetch x2 returned 000 mid-run (episode day1; known flap host 12-03/12-05/12-08/12-09); the 08:0x 200 fetch is valid; not new data",
+   "sha256": "3871506564f5b2cba4039ecc9d2f93eeaacf45403a0aa8cf87c62c56e08fa988",
+   "maxdate_20": "20240807",
+   "n2027": 16
+  },
+  {
+   "name": "长宁",
+   "status": "token_churn",
+   "url": "https://kszx.chneic.sh.cn/IndexAction.action",
+   "http_code": "200",
+   "bytes": 29971,
+   "items": [],
+   "note": "byte-equal 29971B, sha(strip) drift vs 12-10; token churn; items+maxdate carried",
+   "sha256": "4fc9af50ac69675121cfdfd74be3a5c6aa8f34ed9887e3467f2f3104ad323422",
+   "maxdate_20": "20261120",
+   "n2027": "4"
+  },
+  {
+   "name": "普陀",
+   "status": "identical",
+   "url": "https://kszx.pte.sh.cn",
+   "http_code": "200",
+   "bytes": 159,
+   "items": [],
+   "note": "200/159B stable JS-shell; byte-equal to baseline (159B); sub-1KB shell - carry per convention (200 response, not failure)",
+   "sha256": "b1a93719170203a53a7375f014667f239cf63a30a63756aa67622074ab9036ad",
+   "maxdate_20": "",
+   "n2027": "0"
+  },
+  {
+   "name": "虹口",
+   "status": "failed",
+   "url": "https://kszx.hongkouedu.com",
+   "http_code": "000",
+   "bytes": 0,
+   "items": [],
+   "note": "failed 000/0B x3 attempts (P/D/P fallback); chronic episode day39 (continuing from 12-10)"
+  },
+  {
+   "name": "松江",
+   "status": "identical",
+   "url": "https://zsb.sjedu.cn",
+   "http_code": "200",
+   "bytes": 2097,
+   "items": [],
+   "note": "byte+sha(strip) identical to 2026-12-10; carry",
+   "sha256": "1de7b613403b8fcb80784791c888943d7de7bdd81346d51a9a93fc1633c9b8fb",
+   "maxdate_20": "",
+   "n2027": "0"
+  },
+  {
+   "name": "金山",
+   "status": "failed",
+   "url": "https://www.jsedu.sh.cn",
+   "http_code": "000",
+   "bytes": 0,
+   "items": [],
+   "note": "failed 000/0B x3 attempts; failure mode changed vs 12-10 (301->000); /jsedu target probed x3 also 000/0B dead; 301-episode continues as day2 (12-08 day1, 12-09 recovered 200/20789B, 12-10 301, 12-11 000); NO URL migration per rule (target never served stably)"
+  },
+  {
+   "name": "奉贤",
+   "status": "failed",
+   "url": "http://www.swzx.shfxjy.cn/",
+   "http_code": "000",
+   "bytes": 0,
+   "items": [],
+   "note": "failed 000/0B x3 attempts (P/D/P fallback); chronic episode day14 (continuing from 12-10)"
+  },
+  {
+   "name": "青浦",
+   "status": "identical",
+   "url": "https://kszx.qpedu.cn",
+   "http_code": "200",
+   "bytes": 15143,
+   "items": [],
+   "note": "byte+sha(strip) identical to 2026-12-10; carry",
+   "sha256": "c60d039eda93806e44b73f7685e9533dead98cc5e8308784698e194fe52000ce",
+   "maxdate_20": "20260227",
+   "n2027": "2"
+  },
+  {
+   "name": "崇明",
+   "status": "drift-verified",
+   "url": "https://www.shcm.gov.cn",
+   "http_code": "200",
+   "bytes": 68623,
+   "items": [],
+   "note": "DRIFT -488B (69111->68623B), byte-stable x2; benign daily news rotation; n2027 2->4 ctx = 区三届人大一次会议 2027-01-12~14 (gov news, known since 12-10) + 财政局2027会计监督检查名单公示 (finance supervision, non-zhongkao); maxdate 20261208 unchanged; not new data",
+   "sha256": "076585433e684aa69851ca96b700aba00b56de7e5e9f5b73a0a24f88059f42b8",
+   "maxdate_20": "20261208",
+   "n2027": 4
+  }
+ ],
+ "new_data": false,
+ "notes": "10/16 success; 5 byte+sha identical (carry); 长宁 token churn; 3 drift-verified benign (黄浦 +140B known 28号-reprint distribution event, 崇明 -488B news rotation, 嘉定 +402B known procurement buckets + host flapped 000 x2 on refetch); failures: 静安 d24 杨浦 d32 虹口 d39 浦东 d38 奉贤 d14 (chronic) + 金山 episode day2 (mode 301->000, /jsedu dead x3); no new data; no ETL"
+}
