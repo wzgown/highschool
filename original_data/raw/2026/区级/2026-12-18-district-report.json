@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-18",
+ "scrape_time": "2026-12-18T08:06:59.230372+08:00",
+ "method": "curl",
+ "run_number": 99,
+ "total_districts": 16,
+ "success_count": 10,
+ "failed_count": 6,
+ "partial_count": 0,
+ "districts": [
+  {
+   "name": "闵行",
+   "status": "success",
+   "url": "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/xxgk_jyj_ywxx_8/List/list_0.htm",
+   "http_code": "200",
+   "bytes": 33687,
+   "sha256": "502e4ad683d16a7d9b8f77cbe3873f8a77f8480026a92f4eb43722a8dd005042",
+   "maxdate_20": "20261207",
+   "n2027": 4,
+   "kw_items": [
+    {
+     "title": "招生管理",
+     "url": "../../xxgk_jyj_ywxx_8/List/index.htm"
+    },
+    {
+     "title": "义务教育招生",
+     "url": "../../xxgk_jyj_ywxx_8_02/List/index.htm"
+    },
+    {
+     "title": "高中阶段学校招生",
+     "url": "../../xxgk_jyj_ywxx_8_03/List/index.htm"
+    },
+    {
+     "title": "高中阶段学校招生|转载：上海市教育委员会关于做好2027年上海市全日制普通中等职业学校自主招收上海市初中应届毕业生中来沪人员随迁子女报名工作的通知",
+     "url": "https://edu.sh.gov.cn/xxgk2_zdgz_rxgkyzs_03/20261207/3d1a908fa8794efaa263ebfd191c30a7.html"
+    },
+    {
+     "title": "高中阶段学校招生|转载：上海市教育委员会关于做好2027年上海市高中阶段学校招生报名工作的通知",
+     "url": "https://edu.sh.gov.cn/xxgk2_zdgz_rxgkyzs_03/20261202/62d43ac63d584d68ba04b8b0ec28dd0d.html"
+    },
+    {
+     "title": "高中阶段学校招生|2026年上海市中等学校高中阶段招生（闵行区）",
+     "url": "../../xxgk_jyj_ywxx_8_03/content/3cfd0b4e-3366-456e-b96d-13df0da6c4c5.htm"
+    },
+    {
+     "title": "高中阶段学校招生|2026年上海市高中学校“1至15志愿”统一招生录取最低分数线（闵行区）",
+     "url": "../../xxgk_jyj_ywxx_8_03/content/3c872451-e7fe-4b54-9d93-0c9bbd4430a0.htm"
+    },
+    {
+     "title": "高中阶段学校招生|转发关于2026年上海市8所民办高中降低最低投档控制分数线的公告",
+     "url": "https://cdn.shmeea.edu.cn/page/08000/20260721/20477.html"
+    },
+    {
+     "title": "高中阶段学校招生|转发2026年上海市高中阶段学校招生最低投档控制分数线确定",
+     "url": "https://www.shmeea.edu.cn/page/08000/20260714/20442.html"
+    },
+    {
+     "title": "高中阶段学校招生|转发上海市教育考试院负责人就2026年上海市高中阶段学校招生录取工作答学生问",
+     "url": "https://www.shmeea.edu.cn/page/08000/20260714/20439.html"
+    },
+    {
+     "title": "高中阶段学校招生|2026年上海市高中阶段学校统一招生录取招生计划（中职校）",
+     "url": "../../xxgk_jyj_ywxx_8_03/content/4204a47f-f984-4a55-a0e9-9b2637501773.htm"
+    },
+    {
+     "title": "高中阶段学校招生|2026年上海市高中阶段学校统一招生录取招生计划（高中学校）",
+     "url": "../../xxgk_jyj_ywxx_8_03/content/c87c6f37-bcf8-49c8-9a39-b50ab624be84.htm"
+    },
+    {
+     "title": "高中阶段学校招生|2026年上海市高中阶段学校名额分配综合评价”名额分配到校“招生计划（闵行区）",
+     "url": "../../xxgk_jyj_ywxx_8_03/content/b96006d5-88f9-4cd8-a8a6-74635475e752.htm"
+    },
+    {
+     "title": "高中阶段学校招生|2026年上海市高中名额分配到区招生计划（闵行区）",
+     "url": "../../xxgk_jyj_ywxx_8_03/content/6c8e827e-8729-4db2-950f-40b7b632f058.htm"
+    },
+    {
+     "title": "义务教育招生|2026年上海市闵行区民办初中“调剂志愿”录取名单",
+     "url": "../../xxgk_jyj_ywxx_8_02/content/2c1c5545-ded2-420a-bf6b-de062a51478c.htm"
+    },
+    {
+     "title": "高中阶段学校招生|2026年闵行区高中阶段学校招收区级优秀体育学生、艺术骨干学生资格确认汇总表",
+     "url": "../../xxgk_jyj_ywxx_8_03/content/6fda82e9-8d46-4a03-8d60-2c7fc3f19eeb.htm"
+    },
+    {
+     "title": "义务教育招生|2026年闵行区民办初中电脑随机录取结果公示",
+     "url": "../../xxgk_jyj_ywxx_8_02/content/e1ba47a8-bf6a-4af5-9f3b-928fb8c8684a.htm"
+    }
+   ],
+   "items": [],
+   "note": "drift-verified benign: +90B (33597->33687, stable x2 refetch); maxdate 20261207 unchanged; n2027 4->4 unchanged; both 2027 mentions = KNOWN edu.sh.gov.cn city-era notices (12-02 沪教委基〔2026〕35号 高中报名通知 + 12-07 中职随迁子女报名通知, both on city pages since 12-02); kw titles all known 2026-cycle items (baseline kw_items was empty -> title-diff artifact, not new items)"
+  },
+  {
+   "name": "浦东",
+   "status": "failed",
+   "url": "https://www.pudong.gov.cn/jyj/",
+   "http_code": "412",
+   "bytes": 3131,
+   "maxdate_20": null,
+   "n2027": null,
+   "kw_items": null,
+   "items": [],
+   "note": "failed 412/3131B (attempts 1, env=proxy); episode day45 (continuing from 2026-12-17 day44)"
+  },
+  {
+   "name": "徐汇",
+   "status": "success",
+   "url": "https://www.xuhui.gov.cn/zsks/egov/front2018/cat/216",
+   "http_code": "200",
+   "bytes": 11869,
+   "sha256": "2220c77155dfaf2ed8727cbc214e420c6ea1a179e5b6eee3dbd40b9bff2de80a",
+   "maxdate_20": "20250313",
+   "n2027": 0,
+   "kw_items": null,
+   "items": [],
+   "note": "byte+sha identical to 2026-12-17; carried kw_items/maxdate/n2027 forward"
+  },
+  {
+   "name": "黄浦",
+   "status": "success",
+   "url": "https://zhaoban.hpe.cn",
+   "http_code": "200",
+   "bytes": 36528,
+   "sha256": "d566dc12a42d11b94ca0c545fd504856fd7d3de837dc6f4198274b19a10330cb",
+   "maxdate_20": "20261207",
+   "n2027": 6,
+   "kw_items": null,
+   "items": [],
+   "note": "byte+sha identical to 2026-12-17; carried kw_items/maxdate/n2027 forward"
+  },
+  {
+   "name": "静安",
+   "status": "failed",
+   "url": "https://www.ja.edu.sh.cn/",
+   "http_code": "0",
+   "bytes": 0,
+   "maxdate_20": null,
+   "n2027": null,
+   "kw_items": null,
+   "items": [],
+   "note": "failed 0/0B (attempts 3, env=proxy); episode day31 (continuing from 2026-12-17 day30)"
+  },
+  {
+   "name": "杨浦",
+   "status": "failed",
+   "url": "https://www.shyp.gov.cn/shypq/jyj/",
+   "http_code": "404",
+   "bytes": 1107,
+   "maxdate_20": null,
+   "n2027": null,
+   "kw_items": null,
+   "items": [],
+   "note": "failed 404/1107B (attempts 1, env=proxy); episode day39 (continuing from 2026-12-17 day38)"
+  },
+  {
+   "name": "宝山",
+   "status": "success",
+   "url": "https://www.bsedu.org.cn/baoshan/zkxx/index.jhtml",
+   "http_code": "200",
+   "bytes": 14854,
+   "sha256": "08f59902e8e56703552cd94b551564614456ba8a26d99f87ce7e8c826a3e3925",
+   "maxdate_20": "",
+   "n2027": 1,
+   "kw_items": null,
+   "items": [],
+   "note": "byte+sha identical to 2026-12-17; carried kw_items/maxdate/n2027 forward"
+  },
+  {
+   "name": "嘉定",
+   "status": "success",
+   "url": "https://www.jiading.gov.cn/jiaoyu/",
+   "http_code": "200",
+   "bytes": 55636,
+   "sha256": "c199b1b16af4d39bc3cc96f31695673ac3bf6a5fa22d59a32e492905794c6e7c",
+   "maxdate_20": "20240807",
+   "n2027": 18,
+   "kw_items": [
+    {
+     "title": "2026年嘉定区义务教育阶段学校招生入学政策问答",
+     "url": "/jiaoyu/bmfw/zcjd/content_960968"
+    },
+    {
+     "title": "2025年嘉定区义务教育阶段学校招生入学政策问答",
+     "url": "https://www.jiading.gov.cn/jiaoyu/publicity/zwgkbzml/zhzw/zcwj/zcjd166/186018"
+    }
+   ],
+   "items": [],
+   "note": "DRIFT +29B (prev 55607B); n2027=18 (prev 18); kw_pairs=2; 2027ctx_signal=0/18 -> benign (no zhongkao-relevant 2027 context)"
+  },
+  {
+   "name": "长宁",
+   "status": "success",
+   "url": "https://kszx.chneic.sh.cn/IndexAction.action",
+   "http_code": "200",
+   "bytes": 29971,
+   "sha256": "3d34c355cef4737fcc1d82b1f108d5c436685dd6b5acf2205b0bf72018d06ef9",
+   "maxdate_20": "20261120",
+   "n2027": 4,
+   "kw_items": [],
+   "items": [],
+   "note": "byte-equal, sha-diff = token churn; carried forward"
+  },
+  {
+   "name": "普陀",
+   "status": "success",
+   "url": "https://kszx.pte.sh.cn",
+   "http_code": "200",
+   "bytes": 159,
+   "maxdate_20": "",
+   "n2027": 0,
+   "kw_items": [],
+   "items": [],
+   "note": "tiny-200 159B, byte-equal"
+  },
+  {
+   "name": "虹口",
+   "status": "failed",
+   "url": "https://kszx.hongkouedu.com",
+   "http_code": "0",
+   "bytes": 0,
+   "maxdate_20": null,
+   "n2027": null,
+   "kw_items": null,
+   "items": [],
+   "note": "failed 0/0B (attempts 3, env=proxy); episode day46 (continuing from 2026-12-17 day45)"
+  },
+  {
+   "name": "松江",
+   "status": "success",
+   "url": "https://zsb.sjedu.cn",
+   "http_code": "200",
+   "bytes": 2185,
+   "sha256": "cb184487baf95b72b1b2bbdbeb8761f78adba642305ed45a3fbbe5dba37fc7d4",
+   "maxdate_20": "",
+   "n2027": 0,
+   "kw_items": [],
+   "items": [],
+   "note": "DRIFT +88B (prev 2097B); n2027=0 (prev 0); kw_pairs=0; 2027ctx_signal=0/0 -> benign (no zhongkao-relevant 2027 context)"
+  },
+  {
+   "name": "金山",
+   "status": "failed",
+   "url": "https://www.jsedu.sh.cn",
+   "http_code": "0",
+   "bytes": 0,
+   "maxdate_20": null,
+   "n2027": null,
+   "kw_items": null,
+   "items": [],
+   "note": "failed 0/0B (attempts 3, env=proxy); episode day9 (continuing from 2026-12-17 day8)"
+  },
+  {
+   "name": "奉贤",
+   "status": "failed",
+   "url": "http://www.swzx.shfxjy.cn/",
+   "http_code": "0",
+   "bytes": 0,
+   "maxdate_20": null,
+   "n2027": null,
+   "kw_items": null,
+   "items": [],
+   "note": "failed 0/0B (attempts 3, env=proxy); episode day21 (continuing from 2026-12-17 day20)"
+  },
+  {
+   "name": "青浦",
+   "status": "success",
+   "url": "https://kszx.qpedu.cn",
+   "http_code": "200",
+   "bytes": 15160,
+   "sha256": "c20cc40f81a33d22ec3cc7a535163c92ae2a3ebd393b5eb8466221b2d0f57e17",
+   "maxdate_20": "20260227",
+   "n2027": 2,
+   "kw_items": null,
+   "items": [],
+   "note": "byte+sha identical to 2026-12-17; carried kw_items/maxdate/n2027 forward"
+  },
+  {
+   "name": "崇明",
+   "status": "success",
+   "url": "https://www.shcm.gov.cn",
+   "http_code": "200",
+   "bytes": 68011,
+   "sha256": "f395b9f41255709d3c2188d615fad4daf525533fedf0a4508c548064eb7b4f2f",
+   "maxdate_20": "20261216",
+   "n2027": 4,
+   "kw_items": null,
+   "items": [],
+   "note": "byte+sha identical to 2026-12-17; carried kw_items/maxdate/n2027 forward"
+  }
+ ],
+ "probes": {
+  "fengxian_old_zsks": "301 redirect->https",
+  "jinshan_jsedu_target": "code=0 size=0B attempts_dynamic"
+ },
+ "new_data": false,
+ "notes": "off-season watch mode run#99: success 10/16, failed 6/16 (all 6 chronic episodes continuing, day counters from 2026-12-17 notes: 浦东412 d45, 静安000 d31, 杨浦404 d39, 虹口000 d46, 金山000 d9, 奉贤000 d21). City 7/7 byte+sha identical, maxdate 20261207 unchanged. 3 byte-drifts investigated and verified benign: 闵行 +90B (known 2027 city-era notices, maxdate/n2027 unchanged, refetch-stable), 嘉定 +29B (news rotation, n2027 18 unchanged, no signal), 松江 +88B (2KB shell template churn). 长宁 token churn carried forward. Probes: 奉贤 old zsks 301->https (swzx migration holding), 金山 /jsedu target still 000 (flap day9). No new data; 2026 cycle complete; 2027-cycle 若干意见 not yet seen."
+}
