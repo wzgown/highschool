@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-28",
+ "scrape_time": "2026-12-28T08:05:06.371131+08:00",
+ "method": "curl",
+ "run_number": 109,
+ "total_districts": 16,
+ "success_count": 11,
+ "failed_count": 5,
+ "partial_count": 0,
+ "districts": [
+  {
+   "url": "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/xxgk_jyj_ywxx_8/List/list_0.htm",
+   "name": "闵行",
+   "status": "success",
+   "http_code": "200",
+   "bytes": 33687,
+   "len_body": 33687,
+   "sha256": "502e4ad683d16a7d9b8f77cbe3873f8a77f8480026a92f4eb43722a8dd005042",
+   "items": [],
+   "note": "bytes 33687 vs 33687 (delta +0); sha identical"
+  },
+  {
+   "url": "https://www.pudong.gov.cn/jyj/",
+   "status": "failed",
+   "http_code": "412",
+   "bytes": 3068,
+   "len_body": 3068,
+   "sha256": null,
+   "note": "episode day 55 (prev 412/2961B, failed 412/3068B (attempts: ambient:412/3066B; direct:412/3016B; retry-ambient:412/3068B))",
+   "name": "浦东",
+   "items": []
+  },
+  {
+   "url": "https://www.xuhui.gov.cn/zsks/egov/front2018/cat/216",
+   "name": "徐汇",
+   "status": "success",
+   "http_code": "200",
+   "bytes": 11869,
+   "len_body": 11869,
+   "sha256": "2220c77155dfaf2ed8727cbc214e420c6ea1a179e5b6eee3dbd40b9bff2de80a",
+   "items": [],
+   "note": "bytes 11869 vs 11869 (delta +0); sha identical"
+  },
+  {
+   "url": "https://zhaoban.hpe.cn",
+   "name": "黄浦",
+   "status": "success",
+   "http_code": "200",
+   "bytes": 36528,
+   "len_body": 36528,
+   "sha256": "bf2459b7605a089d3be55fcc298d3bdeec2189b1f9c096aa4a866c6b3296a0b8",
+   "items": [],
+   "note": "bytes 36528 vs 36528 (delta +0); sha identical"
+  },
+  {
+   "url": "https://www.ja.edu.sh.cn/",
+   "status": "failed",
+   "http_code": "000",
+   "bytes": 0,
+   "len_body": 0,
+   "sha256": null,
+   "note": "episode day 41 (prev 000/0B, failed 000/0B (attempts: ambient:000/0B; direct:000/0B; retry-ambient:000/0B))",
+   "name": "静安",
+   "items": []
+  },
+  {
+   "url": "https://www.shyp.gov.cn/shypq/jyj/",
+   "status": "failed",
+   "http_code": "404",
+   "bytes": 1107,
+   "len_body": 1107,
+   "sha256": null,
+   "note": "episode day 49 (prev 404/1107B, failed 404/1107B (attempts: ambient:404/1107B; direct:404/1107B; retry-ambient:404/1107B))",
+   "name": "杨浦",
+   "items": []
+  },
+  {
+   "url": "https://www.bsedu.org.cn/baoshan/zkxx/index.jhtml",
+   "name": "宝山",
+   "status": "success",
+   "http_code": "200",
+   "bytes": 14854,
+   "len_body": 14854,
+   "sha256": "08f59902e8e56703552cd94b551564614456ba8a26d99f87ce7e8c826a3e3925",
+   "items": [],
+   "note": "bytes 14854 vs 14854 (delta +0); sha identical"
+  },
+  {
+   "url": "https://www.jiading.gov.cn/jiaoyu/",
+   "name": "嘉定",
+   "status": "success",
+   "http_code": "200",
+   "bytes": 55559,
+   "len_body": 55559,
+   "sha256": "1b5c8158b1b5dac827875f1c4d9a4d1c4ef6926ee007cf76bab38bae38ce72c2",
+   "items": [],
+   "note": "bytes 55559 vs 55559 (delta +0); sha identical"
+  },
+  {
+   "url": "https://kszx.chneic.sh.cn/IndexAction.action",
+   "name": "长宁",
+   "status": "success",
+   "http_code": "200",
+   "bytes": 29930,
+   "len_body": 29930,
+   "sha256": "09cb69723ca487f34c8594c12e5d6754f201b0e4042861fae2eda8146f8a479a",
+   "items": [],
+   "note": "token_churn: byte-equal 29930B, fetch+refetch same-size, sha differs only — known churn pattern; items carried"
+  },
+  {
+   "url": "https://kszx.pte.sh.cn",
+   "name": "普陀",
+   "status": "success",
+   "http_code": "200",
+   "bytes": 159,
+   "len_body": 159,
+   "sha256": null,
+   "items": [],
+   "note": "bytes 159 vs 159 (delta +0); sha identical"
+  },
+  {
+   "url": "https://kszx.hongkouedu.com",
+   "status": "failed",
+   "http_code": "000",
+   "bytes": 0,
+   "len_body": 0,
+   "sha256": null,
+   "note": "episode day 56 (prev 000/0B, failed 000/0B (attempts: ambient:000/0B; direct:000/0B; retry-ambient:000/0B))",
+   "name": "虹口",
+   "items": []
+  },
+  {
+   "url": "https://zsb.sjedu.cn",
+   "name": "松江",
+   "status": "success",
+   "http_code": "200",
+   "bytes": 2108,
+   "len_body": 2108,
+   "sha256": "dfd8f32fa26bda3022bbcddcd91b85a8de9c4a587ff0f9ec632e58f480ca848d",
+   "items": [],
+   "note": "bytes 2108 vs 2108 (delta +0); sha identical"
+  },
+  {
+   "url": "https://www.jsedu.sh.cn",
+   "name": "金山",
+   "status": "success",
+   "http_code": "200",
+   "bytes": 20789,
+   "len_body": 20789,
+   "sha256": "9c2f5f33bd721e9a77808e2d7223119c0a075ae3a755064e9ed3d4b100083078",
+   "items": [],
+   "note": "bytes 20789 vs 20789 (delta +0); sha identical"
+  },
+  {
+   "url": "http://www.swzx.shfxjy.cn/",
+   "status": "failed",
+   "http_code": "000",
+   "bytes": 0,
+   "len_body": 0,
+   "sha256": null,
+   "note": "episode day 31 (prev 000/0B, failed 000/0B (attempts: ambient:000/0B; direct:000/0B; retry-ambient:000/0B))",
+   "name": "奉贤",
+   "items": []
+  },
+  {
+   "url": "https://kszx.qpedu.cn",
+   "name": "青浦",
+   "status": "success",
+   "http_code": "200",
+   "bytes": 15160,
+   "len_body": 15160,
+   "sha256": "c20cc40f81a33d22ec3cc7a535163c92ae2a3ebd393b5eb8466221b2d0f57e17",
+   "items": [],
+   "note": "bytes 15160 vs 15160 (delta +0); sha identical"
+  },
+  {
+   "url": "https://www.shcm.gov.cn",
+   "name": "崇明",
+   "status": "success",
+   "http_code": "200",
+   "bytes": 68904,
+   "len_body": 68904,
+   "sha256": "7d848caab50be60be03d4410e90cac9d2f060a9c740942758e7c529da6e7e521",
+   "items": [],
+   "note": "bytes 68904 vs 68904 (delta +0); sha identical"
+  }
+ ],
+ "probes": [],
+ "new_data": false,
+ "notes": [],
+ "total": 16
+}
