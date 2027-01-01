@@ -1,0 +1,266 @@
+{
+ "date": "2027-01-01",
+ "scrape_time": "2027-01-01T08:04:06.729981",
+ "method": "curl",
+ "run_number": 113,
+ "total_districts": 16,
+ "total": 16,
+ "success_count": 11,
+ "failed_count": 5,
+ "partial_count": 0,
+ "new_data": true,
+ "notes": "run113: New Year Day watch. 11/16 ok. Baseline = 12-31 report. All URLs runtime-loaded from baseline JSON.",
+ "probes": [],
+ "districts": [
+  {
+   "url": "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/xxgk_jyj_ywxx_8/List/list_0.htm",
+   "name": "闵行",
+   "items": [],
+   "sha256": "502e4ad683d16a7d9b8f77cbe3873f8a77f8480026a92f4eb43722a8dd005042",
+   "http_code": "200",
+   "bytes": 33687,
+   "len_body": 33687,
+   "note": "bytes 33687 vs 33687 (delta +0); sha identical",
+   "class": "identical",
+   "status": "success",
+   "note2": ""
+  },
+  {
+   "url": "https://www.pudong.gov.cn/jyj/",
+   "name": "浦东",
+   "items": [],
+   "sha256": "",
+   "http_code": "412",
+   "bytes": 0,
+   "len_body": 3014,
+   "note": "episode day 59 (prev 412/0B, failed 412/3014B (attempts: ambient:412/3014B; direct:412/2934B))",
+   "class": "failed",
+   "status": "failed",
+   "note2": ""
+  },
+  {
+   "url": "https://www.xuhui.gov.cn/zsks/egov/front2018/cat/216",
+   "name": "徐汇",
+   "items": [
+    {
+     "url": "https://www.xuhui.gov.cn/egov/front2018/doc/1209",
+     "title": "2026年上海市高中学校“1至15志愿”统一招生录取最低分数线（徐汇区）"
+    },
+    {
+     "url": "https://www.xuhui.gov.cn/egov/front2018/doc/1201",
+     "title": "关于2026年徐汇区中招跨区（跨入徐汇）学生收取《2026徐汇区高中阶段学校招生计划..."
+    },
+    {
+     "url": "https://www.xuhui.gov.cn/egov/front2018/doc/1200",
+     "title": "徐汇区2026年高中名额分配到校招生计划"
+    },
+    {
+     "url": "https://www.xuhui.gov.cn/egov/front2018/doc/1199",
+     "title": "徐汇区2026年高中名额分配到区招生计划"
+    },
+    {
+     "url": "https://www.xuhui.gov.cn/egov/front2018/doc/1193",
+     "title": "2026年徐汇区中招跨区报名（跨入）学生注意事项"
+    },
+    {
+     "url": "https://www.xuhui.gov.cn/egov/front2018/doc/1163",
+     "title": "2026年徐汇区中考报名往届生返沪生现场确认须知"
+    },
+    {
+     "url": "https://www.xuhui.gov.cn/egov/front2018/doc/1143",
+     "title": "2025年上海市高中学校1至15志愿统一招生录取最低分数线（徐汇区）"
+    },
+    {
+     "url": "https://www.xuhui.gov.cn/egov/front2018/doc/1133",
+     "title": "关于2025年徐汇区中招跨区（跨入徐汇）学生收取《2025徐汇区高中阶段学校招生计划..."
+    },
+    {
+     "url": "https://www.xuhui.gov.cn/egov/front2018/doc/1132",
+     "title": "徐汇区2025年名额分配到校招生计划"
+    },
+    {
+     "url": "https://www.xuhui.gov.cn/egov/front2018/doc/1131",
+     "title": "徐汇区2025年上海市高中名额分配到区招生计划"
+    }
+   ],
+   "sha256": "8236c62ddfb2051b7c579868d4a48930a3281bce519fed105cb4654c80cfa9d0",
+   "http_code": "200",
+   "bytes": 11846,
+   "len_body": 11846,
+   "note": "bytes 11846 vs 11869 (delta -23); anchor_pairs=17, kw_pairs=10, n2027=1, maxdate=n/a | kw titles: 2026年上海市高中学校“1至15志愿”统一招生录取最低分数线（徐汇区） ;; 关于2026年徐汇区中招跨区（跨入徐汇）学生收取《2026徐汇区高中阶段学校招生 ;; 徐汇区2026年高中名额分配到校招生计划 ;; 徐汇区2026年高中名额分配到区招生计划 ;; 2026年徐汇区中招跨区报名（跨入）学生注意事项",
+   "class": "drift-verified",
+   "status": "success",
+   "note2": ""
+  },
+  {
+   "url": "https://zhaoban.hpe.cn",
+   "name": "黄浦",
+   "items": [],
+   "sha256": "1faccc49683f283589559202d4edbf99fc4dda5798bd3a07dd6dc9486f0f88c9",
+   "http_code": "200",
+   "bytes": 36592,
+   "len_body": 36592,
+   "note": "bytes 36592 vs 36592 (delta +0); sha identical",
+   "class": "identical",
+   "status": "success",
+   "note2": ""
+  },
+  {
+   "url": "https://www.ja.edu.sh.cn/",
+   "name": "静安",
+   "items": [],
+   "sha256": "",
+   "http_code": "000",
+   "bytes": 0,
+   "len_body": 0,
+   "note": "episode day 45 (prev 000/0B, failed 000/0B (attempts: ambient:000/0B; direct:000/0B))",
+   "class": "failed",
+   "status": "failed",
+   "note2": ""
+  },
+  {
+   "url": "https://www.shyp.gov.cn/shypq/jyj/",
+   "name": "杨浦",
+   "items": [],
+   "sha256": "",
+   "http_code": "404",
+   "bytes": 0,
+   "len_body": 1107,
+   "note": "episode day 53 (prev 404/0B, failed 404/1107B (attempts: ambient:404/1107B; direct:404/1107B))",
+   "class": "failed",
+   "status": "failed",
+   "note2": ""
+  },
+  {
+   "url": "https://www.bsedu.org.cn/baoshan/zkxx/index.jhtml",
+   "name": "宝山",
+   "items": [],
+   "sha256": "08f59902e8e56703552cd94b551564614456ba8a26d99f87ce7e8c826a3e3925",
+   "http_code": "200",
+   "bytes": 14854,
+   "len_body": 14854,
+   "note": "bytes 14854 vs 14854 (delta +0); sha identical",
+   "class": "identical",
+   "status": "success",
+   "note2": ""
+  },
+  {
+   "url": "https://www.jiading.gov.cn/jiaoyu/",
+   "name": "嘉定",
+   "items": [],
+   "sha256": "78459df66ba19ace478da5af162082b38c1392c50def2ec281ecfb102a3452c8",
+   "http_code": "200",
+   "bytes": 55549,
+   "len_body": 55549,
+   "note": "bytes 55549 vs 55462 (delta +87); anchor_pairs=56, kw_pairs=0, n2027=14, maxdate=20240807 | n2027 contexts: yu/tzgg/gg/content_987411\" target=\"_blank\" title=\"标题：嘉定区教育系统 /// 化项目安全测试服务项目中标公告\r 点击数：124\r 发表时间：2026-12-28\">\r         嘉定区教育系统 /// yu/tzgg/gg/content_987094\" target=\"_blank\" title=\"标题：嘉定区教育系统 /// 化项目招标代理服务项目中标公告\r 点击数：182\r 发表时间：2026-12-24\">\r         嘉定区教育系统 /// yu/tzgg/gg/content_987093\" target=\"_blank\" title=\"标题：嘉定区教育系统",
+   "class": "drift-verified",
+   "status": "success",
+   "note2": ""
+  },
+  {
+   "url": "https://kszx.chneic.sh.cn/IndexAction.action",
+   "name": "长宁",
+   "items": [],
+   "sha256": "a1cf5cced46b80cff42c4f72cbec69aed78f33310dfba95f00f198be23ad87d0",
+   "http_code": "200",
+   "bytes": 29971,
+   "len_body": 29971,
+   "note": "bytes 29971 vs 29971 (delta +0); byte-equal, sha differs -> token churn (items carried forward)",
+   "class": "token_churn",
+   "status": "success",
+   "note2": ""
+  },
+  {
+   "url": "https://kszx.pte.sh.cn",
+   "name": "普陀",
+   "items": [],
+   "sha256": "",
+   "http_code": "200",
+   "bytes": 159,
+   "len_body": 159,
+   "note": "bytes 159 vs 159 (delta +0); byte-equal, sha skipped (<1KB body)",
+   "class": "identical",
+   "status": "success",
+   "note2": ""
+  },
+  {
+   "url": "https://kszx.hongkouedu.com",
+   "name": "虹口",
+   "items": [],
+   "sha256": "",
+   "http_code": "000",
+   "bytes": 0,
+   "len_body": 0,
+   "note": "episode day 60 (prev 000/0B, failed 000/0B (attempts: ambient:000/0B; direct:000/0B))",
+   "class": "failed",
+   "status": "failed",
+   "note2": ""
+  },
+  {
+   "url": "https://zsb.sjedu.cn",
+   "name": "松江",
+   "items": [],
+   "sha256": "dfd8f32fa26bda3022bbcddcd91b85a8de9c4a587ff0f9ec632e58f480ca848d",
+   "http_code": "200",
+   "bytes": 2108,
+   "len_body": 2108,
+   "note": "bytes 2108 vs 2108 (delta +0); sha identical",
+   "class": "identical",
+   "status": "success",
+   "note2": ""
+  },
+  {
+   "url": "https://www.jsedu.sh.cn",
+   "name": "金山",
+   "items": [],
+   "sha256": "9c2f5f33bd721e9a77808e2d7223119c0a075ae3a755064e9ed3d4b100083078",
+   "http_code": "200",
+   "bytes": 20789,
+   "len_body": 20789,
+   "note": "bytes 20789 vs 20789 (delta +0); sha identical",
+   "class": "identical",
+   "status": "success",
+   "note2": ""
+  },
+  {
+   "url": "http://www.swzx.shfxjy.cn/",
+   "name": "奉贤",
+   "items": [],
+   "sha256": "",
+   "http_code": "000",
+   "bytes": 0,
+   "len_body": 0,
+   "note": "episode day 35 (prev 000/0B, failed 000/0B (attempts: ambient:000/0B; direct:000/0B))",
+   "class": "failed",
+   "status": "failed",
+   "note2": ""
+  },
+  {
+   "url": "https://kszx.qpedu.cn",
+   "name": "青浦",
+   "items": [],
+   "sha256": "a02bc74842eed1a2d1e23fb7bd18d23127d32fbd5d12c5bd4b3c9a3c65752718",
+   "http_code": "200",
+   "bytes": 15036,
+   "len_body": 15036,
+   "note": "bytes 15036 vs 15036 (delta +0); sha identical",
+   "class": "identical",
+   "status": "success",
+   "note2": ""
+  },
+  {
+   "url": "https://www.shcm.gov.cn",
+   "name": "崇明",
+   "items": [],
+   "sha256": "70a151dd52b7a51af9c97ce8a5ab8d16e8fec15dcaa706fdd197b2b2d0609807",
+   "http_code": "200",
+   "bytes": 68173,
+   "len_body": 68173,
+   "note": "bytes 68173 vs 68243 (delta -70); anchor_pairs=51, kw_pairs=0, n2027=6, maxdate=20261230 | n2027 contexts: 8f8c-43cb-b55d-07c657fc6215.html\" class=\"notice-box\" title=\" /// b55d-07c657fc6215.html\" class=\"notice-box\" title=\"2027年1月7日至 /// \" target=\"_blank\">\r                                     <h3> /// _blank\">\r                                     <h3>2027年1月7日至 /// db83-4c1f-88fa-a6bcdb2f83e2.html\" class=\"notice-box\" title=\"",
+   "class": "drift-verified",
+   "status": "success",
+   "note2": ""
+  }
+ ],
+ "candidates": []
+}

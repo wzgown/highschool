@@ -1,0 +1,98 @@
+{
+ "date": "2027-01-01",
+ "scrape_time": "2027-01-01T08:03:32.128725",
+ "method": "curl",
+ "run_number": 113,
+ "total": 7,
+ "success_count": 7,
+ "failed_count": 0,
+ "new_data": true,
+ "notes": "run113: New Year Day watch. Baseline = 12-31 report.",
+ "pages": [
+  {
+   "url": "https://www.shmeea.edu.cn/page/03000/",
+   "maxdate_20": "20261229",
+   "n2027": "6",
+   "http_code": "200",
+   "bytes": 14302,
+   "len_body": 14302,
+   "sha256": "840a332f57d601853f7f4a27b6fc4e0765837414f7cc74b81d736a19616ea366",
+   "note": "bytes 14302 vs 14310 (delta -8); maxdate 20261229 (prev 20261207); n2027=6 (prev 4) << MAXDATE JUMP - INSPECT | n2027 contexts:  href=\"/page/03100/20261229/20781.html\" title=\"上海市教育考试院关于印发《2027年上海市成人 /// 2027年上海市成人中等职业教育招生工作实施细则》的通知（沪教考院中招〔2026〕25号）\">上海市教育考试院关于印发《2027年上海市成人 /// d1a908fa8794efaa263ebfd191c30a7.html\" title=\"转载：上海市教育委员会关于做好2027年上海市全日 /// 海市全日制普通中等职业学校自主招收上海市初中应届毕业生中来沪人员随迁子女报名工作的通知\">转载：上海市教育委员会关于做好2027年上海市全日 /// 2d43ac63d584d68ba04b8b0ec28dd0d.html\" title=\"转载：上海市教育委员会关于做好2027年上海市高中 /// tle=\"转载：上海市教育委员会关于做好2027年上海市高中阶段学校招生报名工作的通知\">转载：上海市教育委员会关于做好2027年上海市高中",
+   "class": "drift-verified",
+   "status": "success"
+  },
+  {
+   "url": "https://www.shmeea.edu.cn/page/03100/",
+   "maxdate_20": "20261229",
+   "n2027": "6",
+   "http_code": "200",
+   "bytes": 10079,
+   "len_body": 10079,
+   "sha256": "5e82a706fd00a9c19bc9a8b9dff7fc227ac9ddc35fd84b5e303dee216e49c1d1",
+   "note": "bytes 10079 vs 10038 (delta +41); maxdate 20261229 (prev 20261207); n2027=6 (prev 4) << MAXDATE JUMP - INSPECT | n2027 contexts:  href=\"/page/03100/20261229/20781.html\" title=\"上海市教育考试院关于印发《2027年上海市成人 /// 2027年上海市成人中等职业教育招生工作实施细则》的通知（沪教考院中招〔2026〕25号）\">上海市教育考试院关于印发《2027年上海市成人 /// d1a908fa8794efaa263ebfd191c30a7.html\" title=\"转载：上海市教育委员会关于做好2027年上海市全日 /// 海市全日制普通中等职业学校自主招收上海市初中应届毕业生中来沪人员随迁子女报名工作的通知\">转载：上海市教育委员会关于做好2027年上海市全日 /// 2d43ac63d584d68ba04b8b0ec28dd0d.html\" title=\"转载：上海市教育委员会关于做好2027年上海市高中 /// tle=\"转载：上海市教育委员会关于做好2027年上海市高中阶段学校招生报名工作的通知\">转载：上海市教育委员会关于做好2027年上海市高中",
+   "class": "drift-verified",
+   "status": "success"
+  },
+  {
+   "url": "https://www.shmeea.edu.cn/page/03200/",
+   "maxdate_20": "20260707",
+   "n2027": 0,
+   "http_code": "200",
+   "bytes": 9893,
+   "len_body": 9893,
+   "sha256": "d76b969b06283a4726e06932c600e41e6b9930e2abbd972d6aed196bd6ae74aa",
+   "note": "bytes 9893 vs 9893 (delta +0); sha identical",
+   "class": "identical",
+   "status": "success"
+  },
+  {
+   "url": "https://www.shmeea.edu.cn/page/03300/",
+   "maxdate_20": "20260512",
+   "n2027": 0,
+   "http_code": "200",
+   "bytes": 8667,
+   "len_body": 8667,
+   "sha256": "821fa2cdf3a1145e9baa6a5aa4a49232b8669066d1808c8ff299e8ad337cdaa9",
+   "note": "bytes 8667 vs 8667 (delta +0); sha identical",
+   "class": "identical",
+   "status": "success"
+  },
+  {
+   "url": "https://www.shmeea.edu.cn/page/03400/",
+   "maxdate_20": "20260621",
+   "n2027": 0,
+   "http_code": "200",
+   "bytes": 8560,
+   "len_body": 8560,
+   "sha256": "46177eab256b5ffaf7d115ae98e8d6f3ff12e2db66f1d2c7d5c319792fd59c0c",
+   "note": "bytes 8560 vs 8560 (delta +0); sha identical",
+   "class": "identical",
+   "status": "success"
+  },
+  {
+   "url": "https://www.shmeea.edu.cn/page/03500/",
+   "maxdate_20": "20260710",
+   "n2027": 0,
+   "http_code": "200",
+   "bytes": 8658,
+   "len_body": 8658,
+   "sha256": "534bde759eaa0af161a42d2dda6ea6e380df725e9a5b06ebbe9cef483a2e3d68",
+   "note": "bytes 8658 vs 8658 (delta +0); sha identical",
+   "class": "identical",
+   "status": "success"
+  },
+  {
+   "url": "https://www.shmeea.edu.cn/page/03600/",
+   "maxdate_20": "20260723",
+   "n2027": 0,
+   "http_code": "200",
+   "bytes": 8809,
+   "len_body": 8809,
+   "sha256": "e6532b5cc4a26c3683bb618575ddc70c937112fc8c4f76730d38cb129c446e56",
+   "note": "bytes 8809 vs 8809 (delta +0); sha identical",
+   "class": "identical",
+   "status": "success"
+  }
+ ],
+ "city_candidates": []
+}
