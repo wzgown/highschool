@@ -1,0 +1,97 @@
+{
+ "date": "2027-01-02",
+ "scrape_time": "2027-01-02T08:03:22.565737",
+ "method": "curl",
+ "run_number": 114,
+ "total": 7,
+ "success_count": 7,
+ "failed_count": 0,
+ "new_data": false,
+ "notes": "run114: baseline = 2027-01-01 report. All URLs runtime-loaded.",
+ "pages": [
+  {
+   "url": "https://www.shmeea.edu.cn/page/03000/",
+   "http_code": "200",
+   "bytes": 14302,
+   "len_body": 14302,
+   "lane": "proxy",
+   "sha256": "840a332f57d601853f7f4a27b6fc4e0765837414f7cc74b81d736a19616ea366",
+   "maxdate_20": "20261229",
+   "n2027": "6",
+   "class": "identical",
+   "note": "bytes 14302 vs 14302 (delta +0); sha identical"
+  },
+  {
+   "url": "https://www.shmeea.edu.cn/page/03100/",
+   "http_code": "200",
+   "bytes": 10079,
+   "len_body": 10079,
+   "lane": "proxy",
+   "sha256": "5e82a706fd00a9c19bc9a8b9dff7fc227ac9ddc35fd84b5e303dee216e49c1d1",
+   "maxdate_20": "20261229",
+   "n2027": "6",
+   "class": "identical",
+   "note": "bytes 10079 vs 10079 (delta +0); sha identical"
+  },
+  {
+   "url": "https://www.shmeea.edu.cn/page/03200/",
+   "http_code": "200",
+   "bytes": 9893,
+   "len_body": 9893,
+   "lane": "proxy",
+   "sha256": "d76b969b06283a4726e06932c600e41e6b9930e2abbd972d6aed196bd6ae74aa",
+   "maxdate_20": "20260707",
+   "n2027": 0,
+   "class": "identical",
+   "note": "bytes 9893 vs 9893 (delta +0); sha identical"
+  },
+  {
+   "url": "https://www.shmeea.edu.cn/page/03300/",
+   "http_code": "200",
+   "bytes": 8667,
+   "len_body": 8667,
+   "lane": "proxy",
+   "sha256": "821fa2cdf3a1145e9baa6a5aa4a49232b8669066d1808c8ff299e8ad337cdaa9",
+   "maxdate_20": "20260512",
+   "n2027": 0,
+   "class": "identical",
+   "note": "bytes 8667 vs 8667 (delta +0); sha identical"
+  },
+  {
+   "url": "https://www.shmeea.edu.cn/page/03400/",
+   "http_code": "200",
+   "bytes": 8560,
+   "len_body": 8560,
+   "lane": "proxy",
+   "sha256": "46177eab256b5ffaf7d115ae98e8d6f3ff12e2db66f1d2c7d5c319792fd59c0c",
+   "maxdate_20": "20260621",
+   "n2027": 0,
+   "class": "identical",
+   "note": "bytes 8560 vs 8560 (delta +0); sha identical"
+  },
+  {
+   "url": "https://www.shmeea.edu.cn/page/03500/",
+   "http_code": "200",
+   "bytes": 8658,
+   "len_body": 8658,
+   "lane": "proxy",
+   "sha256": "534bde759eaa0af161a42d2dda6ea6e380df725e9a5b06ebbe9cef483a2e3d68",
+   "maxdate_20": "20260710",
+   "n2027": 0,
+   "class": "identical",
+   "note": "bytes 8658 vs 8658 (delta +0); sha identical"
+  },
+  {
+   "url": "https://www.shmeea.edu.cn/page/03600/",
+   "http_code": "200",
+   "bytes": 8809,
+   "len_body": 8809,
+   "lane": "proxy",
+   "sha256": "e6532b5cc4a26c3683bb618575ddc70c937112fc8c4f76730d38cb129c446e56",
+   "maxdate_20": "20260723",
+   "n2027": 0,
+   "class": "identical",
+   "note": "bytes 8809 vs 8809 (delta +0); sha identical"
+  }
+ ]
+}
